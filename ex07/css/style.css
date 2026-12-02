@@ -1,13 +1,14 @@
-body { background: #ececec; font-family: "Segoe UI", sans-serif; color: #333; padding: 30px 16px; }
-.card { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 8px; overflow: hidden; }
-.head { background: #C8102E; color: #fff; text-align: center; padding: 18px; }
-.subhead { background: #FBE3E8; color: #C8102E; text-align: center; padding: 10px; font-weight: bold; }
-.body { display: flex; }
-.col { flex: 1; padding: 20px 24px; }
-.col.left { border-right: 1px solid #ddd; }
-.prize { padding: 0 24px 20px; }
-.col.right img { float: right; width: 180px; margin-left: 16px; border-radius: 6px; }
+body { margin: 0; background: #ececec; font-family: "Segoe UI", sans-serif; color: #333; padding: 30px 16px; }
+.khung-km { width: 860px; max-width: 100%; margin: 0 auto; background: #FFFFFF; border-radius: 8px; overflow: hidden; box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15); }
+header { background: #C8102E; color: #FFFFFF; padding: 14px; text-align: center; }
+header h1 { margin: 0; font-size: 1.6rem; }
+.dai-phu { background: #FBE3E8; color: #C8102E; font-weight: 700; padding: 7px; text-align: center; }
+.hai-cot { display: flex; }
+.cot-trai, .cot-phai { flex: 1; padding: 20px 24px; }
+.cot-trai { border-right: 1px solid #ddd; }
+.cot-phai img { float: right; width: 180px; margin-left: 16px; border-radius: 6px; }
+.cach-thuc { padding: 0 24px 20px; }
 h3 { color: #C8102E; }
 h3::before { content: "\25A1"; margin-right: 8px; }
 ul { padding-left: 22px; line-height: 1.7; }
-@media (max-width:640px){.body{flex-direction:column}.col.left{border-right:none}}
+@media (max-width:640px){.hai-cot{flex-direction:column}.cot-trai{border-right:none}}

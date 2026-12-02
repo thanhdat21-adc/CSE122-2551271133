@@ -1,8 +1,8 @@
-body { margin: 0; background: linear-gradient(#7ec8e3, #0a5c8a); font-family: "Segoe UI", sans-serif; padding: 40px 16px; }
-.card { max-width: 900px; margin: 0 auto; background: #f4f9fc; border-radius: 12px; padding: 30px; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #7ec8e3, #0a5c8a); font-family: "Segoe UI", sans-serif; padding: 40px 16px; }
+.bai-viet { width: 820px; max-width: 100%; background: rgba(255, 255, 255, 0.95); border-radius: 10px; padding: 28px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25); }
 h1 { text-align: center; color: #0b3d5c; }
-.lead { background: #0b3d5c; color: #fff; font-style: italic; padding: 15px; border-radius: 8px; }
-img { float: right; width: 300px; margin: 0 0 15px 20px; border-radius: 8px; }
-p { text-align: justify; line-height: 1.7; }
-.body p::first-letter { font-size: 3rem; font-weight: bold; color: #0b3d5c; float: left; padding-right: 6px; }
-@media (max-width:600px){img{float:none;display:block;margin:0 auto 15px;width:100%}}
+.sapo { background: #0b3d5c; color: #FFFFFF; font-style: italic; padding: 14px 18px; border-radius: 6px; }
+.anh-noi { float: right; width: 260px; margin: 0 0 14px 18px; border-radius: 8px; }
+.than-bai { text-align: justify; line-height: 1.7; }
+.than-bai::first-letter { font-size: 3rem; font-weight: bold; color: #0b3d5c; float: left; line-height: 0.85; padding: 0.15rem 0.4rem 0 0; }
+@media (max-width:600px){.anh-noi{float:none;display:block;margin:0 auto 14px;width:100%}}

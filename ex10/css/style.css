@@ -1,17 +1,16 @@
-body { background: #eceff3; font-family: "Segoe UI", sans-serif; padding: 40px 16px; }
-.form-card { max-width: 720px; margin: 0 auto; background: #fff; border-radius: 12px; overflow: hidden; }
-.form-head { background: #0f766e; color: #fff; padding: 22px 26px; }
-.form-head h1 { margin: 0; }
+body { margin: 0; background: #eceff3; font-family: "Segoe UI", sans-serif; padding: 40px 16px; }
+.the-form { width: 660px; max-width: 100%; margin: 0 auto; background: #FFFFFF; border-radius: 12px; overflow: hidden; box-shadow: 0 14px 34px rgba(0, 0, 0, 0.15); }
+header { background: #0f766e; color: #FFFFFF; padding: 20px 26px; }
+header h1 { margin: 0; }
 form { padding: 24px 26px; }
-.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+.dong-2-cot { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 label { display: block; color: #334155; font-weight: bold; margin-bottom: 6px; }
 input, select, textarea { width: 100%; padding: 10px; border: 1px solid #cbd5e1; border-radius: 8px; }
 .field { margin-bottom: 16px; }
-.agree { margin-bottom: 16px; }
-.agree input { width: auto; justify-self: center; align-self: center; }
-.agree label { margin: 0; }
-.buttons { display: flex; gap: 12px; }
+.dong-2-cot input[type=checkbox] { width: auto; justify-self: center; align-self: center; }
+.dong-2-cot label { margin: 0; align-self: center; }
+.nut { display: flex; gap: 12px; }
 button { padding: 10px 24px; border: none; border-radius: 8px; cursor: pointer; }
-.btn-send { background: #0f766e; color: #fff; }
-.btn-reset { background: #e2e8f0; }
-@media (max-width:600px){.grid{grid-template-columns:1fr}}
+.btn-gui { background: #0f766e; color: #FFFFFF; }
+.btn-lai { background: #e2e8f0; }
+@media (max-width:600px){.dong-2-cot{grid-template-columns:1fr}}
