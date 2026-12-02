@@ -5,6 +5,7 @@ body { background: #ececec; font-family: "Segoe UI", sans-serif; color: #333; pa
 .body { display: flex; }
 .col { flex: 1; padding: 20px 24px; }
 .col.left { border-right: 1px solid #ddd; }
+.prize { padding: 0 24px 20px; }
 .col.right img { float: right; width: 180px; margin-left: 16px; border-radius: 6px; }
 h3 { color: #C8102E; }
 h3::before { content: "\25A1"; margin-right: 8px; }
