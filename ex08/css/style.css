@@ -1,0 +1,15 @@
+body { background: #ececec; font-family: "Segoe UI", sans-serif; color: #222; padding: 24px 14px; }
+.page { max-width: 960px; margin: 0 auto; background: #fff; border-radius: 8px; overflow: hidden; }
+header { padding: 16px 24px; border-bottom: 3px solid #1668C1; }
+header h1 { margin: 0; color: #1668C1; text-decoration: underline; }
+.layout { display: flex; }
+nav { flex: 0 0 190px; background: #f5f7fa; padding: 16px; }
+nav a { display: block; color: #1668C1; text-decoration: none; padding: 5px 0; }
+main { flex: 1; padding: 20px 24px; }
+.cat-bar { background: #1668C1; color: #fff; padding: 8px 12px; border-radius: 5px; }
+article { display: flex; gap: 14px; padding: 10px 0; border-bottom: 1px dashed #ccc; }
+article img { flex: 0 0 140px; width: 140px; height: 100px; object-fit: cover; border-radius: 6px; }
+article h3 { margin: 0 0 4px; color: #1668C1; }
+.back { display: block; text-align: right; }
+.back a { color: #1668C1; font-size: .85rem; }
+@media (max-width:640px){.layout{flex-direction:column}nav{flex:none}article{flex-direction:column}article img{width:100%}}

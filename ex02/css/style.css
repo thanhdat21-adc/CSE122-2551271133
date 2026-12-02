@@ -1,0 +1,6 @@
+body { margin: 0; background: linear-gradient(#C9A227, #A8861B); color: #fff; font-family: "Segoe UI", sans-serif; padding: 40px 20px; }
+.tour { max-width: 900px; margin: 0 auto; }
+h1 { text-align: center; font-style: italic; text-shadow: 1px 1px 3px rgba(0,0,0,0.35); }
+img { float: right; width: 300px; margin: 0 0 15px 20px; border: 4px solid rgba(255,255,255,0.6); border-radius: 6px; }
+p { text-align: justify; line-height: 1.7; }
+@media (max-width:600px){img{float:none;display:block;margin:0 auto 15px;width:100%}}

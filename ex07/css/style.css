@@ -1,0 +1,12 @@
+body { background: #ececec; font-family: "Segoe UI", sans-serif; color: #333; padding: 30px 16px; }
+.card { max-width: 900px; margin: 0 auto; background: #fff; border-radius: 8px; overflow: hidden; }
+.head { background: #C8102E; color: #fff; text-align: center; padding: 18px; }
+.subhead { background: #FBE3E8; color: #C8102E; text-align: center; padding: 10px; font-weight: bold; }
+.body { display: flex; }
+.col { flex: 1; padding: 20px 24px; }
+.col.left { border-right: 1px solid #ddd; }
+.col.right img { float: right; width: 180px; margin-left: 16px; border-radius: 6px; }
+h3 { color: #C8102E; }
+h3::before { content: "\25A1"; margin-right: 8px; }
+ul { padding-left: 22px; line-height: 1.7; }
+@media (max-width:640px){.body{flex-direction:column}.col.left{border-right:none}}

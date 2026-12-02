@@ -1,0 +1,8 @@
+body { font-family: "Segoe UI", sans-serif; color: #222; padding: 30px 16px; }
+.wrap { max-width: 900px; margin: 0 auto; }
+h1 { text-align: center; color: #1565C0; text-transform: uppercase; }
+.hero { width: 100%; display: block; border-radius: 8px; }
+p { text-align: justify; line-height: 1.7; }
+p::first-letter { font-size: 3rem; font-weight: bold; color: #C62828; float: left; padding-right: 6px; }
+.subbar { background: #1565C0; color: #fff; text-align: right; padding: 10px 16px; border-radius: 6px; }
+@media (max-width:600px){h1{font-size:1.4rem}}
