@@ -3,7 +3,7 @@ body { margin: 0; font-family: "Times New Roman", serif; color: #222; padding: 3
 .bocuc-2-cot { display: grid; grid-template-columns: 220px 1fr; gap: 24px; }
 .anh-hong { align-self: center; }
 .anh-hong img { max-width: 100%; border-radius: 8px; }
-h1 { text-align: center; color: #C2185B; font-size: 26px; margin: 0 0 22px; }
+h1 { text-align: center; color: #C2185B; font-size: 2rem; margin: 0 0 22px; }
 .nhan-muc { display: inline-block; background: #FFC0CB; padding: 4px 10px; font-size: 16px; }
 .ds-vuong { list-style-type: square; line-height: 1.9; }
 .ds-tron { list-style-type: circle; line-height: 1.9; }
