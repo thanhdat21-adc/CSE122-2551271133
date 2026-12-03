@@ -7,12 +7,12 @@ header h1 { margin: 0; font-size: 1.6rem; }
 .cot-trai, .cot-phai { flex: 1; padding: 20px 24px; }
 .cot-trai { border-right: 1px solid #ddd; }
 .cot-phai img { float: right; width: 180px; margin-left: 16px; border-radius: 6px; }
-.cach-thuc { margin-left: 50%; padding: 4px 24px 24px; }
+.cach-thuc { width: 50%; box-sizing: border-box; padding: 4px 24px 24px; }
 h3 { color: #C8102E; }
 h3::before { content: "\25A1"; margin-right: 8px; }
 ul { padding-left: 22px; line-height: 1.7; }
 @media (max-width: 640px) {
   .hai-cot { flex-direction: column; }
   .cot-trai { border-right: none; }
-  .cach-thuc { margin-left: 0; }
+  .cach-thuc { width: 100%; }
 }

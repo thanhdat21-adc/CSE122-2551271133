@@ -1,4 +1,4 @@
-body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #7ec8e3, #0a5c8a); font-family: "Segoe UI", sans-serif; padding: 40px 16px; }
+body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(160deg, #7ec8e3, #0a5c8a); font-family: "Times New Roman", serif; padding: 40px 16px; }
 .bai-viet { width: 820px; max-width: 100%; background: rgba(255, 255, 255, 0.95); border-radius: 10px; padding: 28px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25); }
 h1 { text-align: center; color: #0b3d5c; }
 .sapo { background: #0b3d5c; color: #FFFFFF; font-style: italic; padding: 14px 18px; border-radius: 6px; }
