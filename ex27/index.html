@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh lam thắng cảnh Việt Nam</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="container py-4">
+    <h1 class="page-title text-center display-6 fw-bold mb-4">Danh lam thắng cảnh</h1>
+
+    <section class="row g-4">
+      <div class="col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm border-0">
+          <img src="images/2-son-doong.jpg" class="card-img-top" alt="Hang Sơn Đoòng">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Hang Sơn Đoòng</h2>
+            <p class="card-text">Hang động tự nhiên lớn nhất thế giới.</p>
+            <button type="button" class="btn btn-danger mt-auto w-100" data-bs-toggle="modal" data-bs-target="#sonDoongModal">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm border-0">
+          <img src="images/5-mekong.jpg" class="card-img-top" alt="Đồng bằng sông Cửu Long">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">ĐBSCL</h2>
+            <p class="card-text">Miệt vườn sông nước trù phú.</p>
+            <button type="button" class="btn btn-danger mt-auto w-100" data-bs-toggle="modal" data-bs-target="#mekongModal">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+      <div class="col-sm-6 col-lg-4">
+        <article class="card h-100 shadow-sm border-0">
+          <img src="images/6-phong-nha.jpg" class="card-img-top" alt="Động Phong Nha">
+          <div class="card-body d-flex flex-column">
+            <h2 class="card-title h5">Động Phong Nha</h2>
+            <p class="card-text">Hệ thống hang động kỳ vĩ.</p>
+            <button type="button" class="btn btn-danger mt-auto w-100" data-bs-toggle="modal" data-bs-target="#phongNhaModal">Chi tiết</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="accordion info-accordion mt-4" id="travelAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#experiencePanel" aria-expanded="true" aria-controls="experiencePanel">
+            Kinh nghiệm du lịch
+          </button>
+        </h2>
+        <div id="experiencePanel" class="accordion-collapse collapse show" data-bs-parent="#travelAccordion">
+          <div class="accordion-body">
+            Chuẩn bị giấy tờ, đặt tour sớm, mang theo thuốc chống côn trùng. Nên đi vào mùa khô (tháng 10 - 4) để thuận tiện di chuyển và ngắm cảnh.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#costPanel" aria-expanded="false" aria-controls="costPanel">
+            Chi phí dự kiến
+          </button>
+        </h2>
+        <div id="costPanel" class="accordion-collapse collapse" data-bs-parent="#travelAccordion">
+          <div class="accordion-body">
+            Vé tham quan 300.000đ, lưu trú 500.000đ/đêm, ăn uống 200.000đ/ngày. Tổng chi phí cho hành trình 3 ngày 2 đêm khoảng 3.500.000đ/người.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal fade" id="sonDoongModal" tabindex="-1" aria-labelledby="sonDoongLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="sonDoongLabel">Hang Sơn Đoòng - Quảng Bình</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img src="images/2-son-doong.jpg" class="img-fluid rounded mb-3" alt="Hang Sơn Đoòng">
+          <p>Hang Sơn Đoòng được xem là hang động tự nhiên lớn nhất thế giới, trần hang cao tới 200 m, có sông ngầm và "bức tường Việt Nam" cản lối.</p>
+          <ul class="mb-0">
+            <li>Thời điểm lý tưởng: tháng 1 - 8</li>
+            <li>Thời lượng tour: 6 ngày 5 đêm</li>
+            <li>Chi phí tham khảo: 3.000 USD</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-danger">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="mekongModal" tabindex="-1" aria-labelledby="mekongLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="mekongLabel">Đồng bằng sông Cửu Long - Cần Thơ</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img src="images/5-mekong.jpg" class="img-fluid rounded mb-3" alt="Đồng bằng sông Cửu Long">
+          <p>Miệt vườn sông nước trù phú với chợ nổi Cái Răng, vườn trái cây và hệ thống kênh rạch chằng chịt, phù hợp cho tour trải nghiệm homestay.</p>
+          <ul class="mb-0">
+            <li>Thời điểm lý tưởng: mùa trái chín (tháng 5 - 8)</li>
+            <li>Thời lượng tour: 2 ngày 1 đêm</li>
+            <li>Chi phí tham khảo: 1.500.000đ</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-danger">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="phongNhaModal" tabindex="-1" aria-labelledby="phongNhaLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title h5" id="phongNhaLabel">Động Phong Nha - Quảng Bình</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+        </div>
+        <div class="modal-body">
+          <img src="images/6-phong-nha.jpg" class="img-fluid rounded mb-3" alt="Động Phong Nha">
+          <p>Hệ thống hang động kỳ vĩ thuộc Vườn quốc gia Phong Nha - Kẻ Bàng, Di sản thiên nhiên thế giới, nổi bật với stream ngầm dài 13.969 m.</p>
+          <ul class="mb-0">
+            <li>Thời điểm lý tưởng: quanh năm</li>
+            <li>Thời lượng tour: 1 ngày</li>
+            <li>Chi phí tham khảo: 800.000đ</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Đóng</button>
+          <button type="button" class="btn btn-danger">Đặt ngay</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
