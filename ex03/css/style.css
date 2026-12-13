@@ -6,3 +6,8 @@ h1 { text-align: center; color: #0b3d5c; }
 .article-body { text-align: justify; line-height: 1.7; }
 .article-body::first-letter { font-size: 3rem; font-weight: bold; color: #0b3d5c; float: left; line-height: 0.85; padding: 0.15rem 0.4rem 0 0; }
 @media (max-width:600px){.inner-image{float:none;display:block;margin:0 auto 14px;width:100%}}
+
+/* Giao diện tối: chỉ làm nền trang chìm, nội dung trong thẻ giữ nguyên */
+@media (prefers-color-scheme: dark) {
+  body { background: #071B29; }
+}
