@@ -16,3 +16,8 @@ ul { padding-left: 22px; line-height: 1.7; }
   .col-left { border-right: none; }
   .how-to-redeem { width: 100%; }
 }
+
+/* Giao diện tối: chỉ làm nền trang chìm, nội dung trong thẻ giữ nguyên */
+@media (prefers-color-scheme: dark) {
+  body { background: #1F2430; }
+}
