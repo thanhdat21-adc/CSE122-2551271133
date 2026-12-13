@@ -4,3 +4,8 @@ h1 { color: #FFFFFF; font-size: 26px; text-align: center; text-shadow: 1px 1px 3
 .inner-image { float: right; width: 260px; margin: 0 0 14px 18px; border: 3px solid rgba(255,255,255,0.85); border-radius: 4px; }
 p { text-align: justify; line-height: 1.7; }
 @media (max-width:600px){.inner-image{float:none;display:block;margin:0 auto 14px;width:100%}}
+
+/* Giao diện tối: chỉ làm nền trang chìm, nội dung trong thẻ giữ nguyên */
+@media (prefers-color-scheme: dark) {
+  body { background: #1F2430; }
+}
