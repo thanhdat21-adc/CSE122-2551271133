@@ -1,0 +1,25 @@
+body { background-color: #e9ecef; margin: 0; }
+.dashboard { display: flex; min-height: 100vh; }
+.sidebar { width: 230px; flex-shrink: 0; background-color: #212529; color: #ffffff; min-height: 100vh; }
+.sidebar-brand { border-bottom: 1px solid #343a40; padding-bottom: 0.75rem; }
+.sidebar-link { color: #adb5bd; text-decoration: none; padding: 0.65rem 0.9rem; border-radius: 0.5rem; margin-bottom: 0.35rem; }
+.sidebar-link:hover { color: #ffffff; background-color: #343a40; }
+.sidebar-link.active { background-color: #0d6efd; color: #ffffff; }
+.dashboard-main { min-width: 0; }
+.header-badge { font-size: 0.9rem; }
+.stat-label { color: #6c757d; font-size: 0.95rem; }
+.stat-value { font-size: 2rem; font-weight: 700; color: #212529; line-height: 1.1; }
+.progress-slim { height: 8px; border-radius: 4px; }
+.progress-seventy { width: 70%; }
+.progress-seventy-five { width: 75%; }
+.progress-seventy-eight { width: 78%; }
+.progress-twenty-five { width: 25%; }
+.chapter-card .list-group-item { font-size: 1.05rem; }
+.chapter-card .badge { font-size: 0.85rem; }
+
+@media (max-width: 767.98px) {
+  .dashboard { flex-direction: column; }
+  .sidebar { width: 100%; min-height: auto; }
+  .sidebar .nav { flex-direction: row !important; flex-wrap: wrap; gap: 0.25rem; }
+  .sidebar-link { margin-bottom: 0; }
+}
