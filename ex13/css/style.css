@@ -1,0 +1,83 @@
+/* Bài 13 — Đồng hồ số dùng ảnh GIF, cập nhật mỗi giây */
+
+body {
+    margin: 0;
+    padding: 40px 16px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: #EFEFEF;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.wrapper {
+    width: 900px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* --- Khung đồng hồ nền đen --- */
+
+.clock-frame {
+    padding: 34px 20px;
+    border-radius: 22px;
+    background: #000000;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+.clock {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.clock img {
+    height: 52px;
+    width: auto;
+    display: block;
+}
+
+.clock img.colon {
+    height: 44px;
+}
+
+/* --- Lời chào theo buổi --- */
+
+.greeting-card {
+    margin-top: 26px;
+    padding: 26px 20px;
+    border-radius: 18px;
+    background: #FFFFFF;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+    text-align: center;
+}
+
+.greeting {
+    margin: 0;
+    color: #C62828;
+    font-family: "Times New Roman", Georgia, serif;
+    font-size: 40px;
+}
+
+/* --- Responsive --- */
+
+@media (max-width: 640px) {
+    .clock img {
+        height: 34px;
+    }
+
+    .clock img.colon {
+        height: 28px;
+    }
+
+    .greeting {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #1B1B1B;
+    }
+}
