@@ -1,0 +1,7 @@
+body { background-color: #e9ecef; }
+.registration-card { border: 0; border-radius: 0.75rem; max-width: 1100px; margin: 0 auto; }
+.form-card-header { border-radius: 0.75rem 0.75rem 0 0; }
+.form-label { font-size: 1.15rem; font-weight: 600; color: #212529; }
+.form-control, .form-select { padding: 0.7rem 0.9rem; }
+.form-check-label { font-size: 1.1rem; }
+.form-check-inline { margin-right: 1.5rem; }
