@@ -1,0 +1,142 @@
+/* Bài 17 — Kiểm tra biểu mẫu bằng JavaScript + biểu thức chính quy */
+
+body {
+    margin: 0;
+    padding: 46px 16px;
+    min-height: 100vh;
+    box-sizing: border-box;
+    background: #FFF7ED;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1F2937;
+}
+
+.form-card {
+    width: 720px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 34px 38px 38px;
+    border: 1px solid #FED7AA;
+    border-radius: 14px;
+    background: #FFFFFF;
+    box-shadow: 0 16px 38px rgba(194, 65, 12, 0.10);
+}
+
+.form-header h1 {
+    margin: 0;
+    color: #C2410C;
+    font-size: 28px;
+}
+
+.form-header p {
+    margin: 8px 0 26px;
+    color: #6B7280;
+    font-size: 17px;
+}
+
+/* --- Từng ô nhập --- */
+
+.field {
+    margin-bottom: 20px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #374151;
+}
+
+.field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    font-size: 17px;
+    font-family: inherit;
+    color: #111827;
+    border: 2px solid #E5E7EB;
+    border-radius: 10px;
+    background: #FFFFFF;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: #C2410C;
+}
+
+.feedback {
+    min-height: 22px;
+    margin: 7px 0 0;
+    font-size: 15px;
+}
+
+.field.invalid input {
+    border-color: #DC2626;
+    background: #FEF2F2;
+}
+
+.field.invalid .feedback {
+    color: #DC2626;
+}
+
+.field.valid input {
+    border-color: #16A34A;
+}
+
+.field.valid .feedback {
+    color: #16A34A;
+}
+
+/* --- Nút gửi --- */
+
+.submit-button {
+    width: 100%;
+    margin-top: 6px;
+    padding: 16px;
+    font-size: 19px;
+    font-family: inherit;
+    color: #FFFFFF;
+    background: #C2410C;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background: #9A3412;
+}
+
+.form-result {
+    min-height: 24px;
+    margin: 16px 0 0;
+    font-size: 16px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.form-result.ok {
+    color: #16A34A;
+}
+
+.form-result.error {
+    color: #DC2626;
+}
+
+/* --- Responsive --- */
+
+@media (max-width: 560px) {
+    .form-card {
+        padding: 24px 20px 28px;
+    }
+
+    .form-header h1 {
+        font-size: 23px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #1C1917;
+    }
+}

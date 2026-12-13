@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 17 — Kiểm tra biểu mẫu bằng JavaScript</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="form-card">
+        <header class="form-header">
+            <h1>Đăng ký tài khoản</h1>
+            <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+        </header>
+
+        <form id="registerForm" novalidate>
+            <div class="field" data-rule="name">
+                <label for="fullName">Họ và tên</label>
+                <input type="text" id="fullName" name="fullName" autocomplete="name">
+                <p class="feedback"></p>
+            </div>
+
+            <div class="field" data-rule="email">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email">
+                <p class="feedback"></p>
+            </div>
+
+            <div class="field" data-rule="password">
+                <label for="password">Mật khẩu</label>
+                <input type="password" id="password" name="password" autocomplete="new-password">
+                <p class="feedback"></p>
+            </div>
+
+            <div class="field" data-rule="confirm">
+                <label for="passwordConfirm">Xác nhận mật khẩu</label>
+                <input type="password" id="passwordConfirm" name="passwordConfirm" autocomplete="new-password">
+                <p class="feedback"></p>
+            </div>
+
+            <button type="submit" class="submit-button">Đăng ký</button>
+
+            <p class="form-result" id="formResult" role="status"></p>
+        </form>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

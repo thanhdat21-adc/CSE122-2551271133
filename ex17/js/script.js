@@ -1,0 +1,110 @@
+// Bài 17 — Kiểm tra biểu mẫu: biểu thức chính quy + thông báo lỗi dưới ô sai.
+
+const form = document.getElementById("registerForm");
+const resultBox = document.getElementById("formResult");
+const fullNameInput = document.getElementById("fullName");
+const emailInput = document.getElementById("email");
+const passwordInput = document.getElementById("password");
+const confirmInput = document.getElementById("passwordConfirm");
+
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+const RULES = [
+    {
+        field: fullNameInput,
+        isValid: function (value) {
+            return value.trim().length > 0;
+        },
+        message: "Họ tên không được để trống"
+    },
+    {
+        field: emailInput,
+        isValid: function (value) {
+            return EMAIL_PATTERN.test(value.trim());
+        },
+        message: "Email không hợp lệ (thiếu tên miền)"
+    },
+    {
+        field: passwordInput,
+        isValid: function (value) {
+            return value.length >= 6;
+        },
+        message: "Mật khẩu phải có ít nhất 6 ký tự"
+    },
+    {
+        field: confirmInput,
+        isValid: function (value) {
+            return value.length > 0 && value === passwordInput.value;
+        },
+        message: "Xác nhận mật khẩu chưa khớp"
+    }
+];
+
+function checkRule(rule) {
+    const wrapper = rule.field.closest(".field");
+    const feedback = wrapper.querySelector(".feedback");
+    const value = rule.field.value;
+
+    if (value === "" && !wrapper.classList.contains("checked")) {
+        wrapper.classList.remove("valid", "invalid");
+        feedback.textContent = "";
+        return false;
+    }
+
+    wrapper.classList.add("checked");
+
+    if (rule.isValid(value)) {
+        wrapper.classList.add("valid");
+        wrapper.classList.remove("invalid");
+        feedback.textContent = "✓ Hợp lệ";
+        return true;
+    }
+
+    wrapper.classList.add("invalid");
+    wrapper.classList.remove("valid");
+    feedback.textContent = "✗ " + rule.message;
+    return false;
+}
+
+function validateForm() {
+    let allValid = true;
+
+    RULES.forEach(function (rule) {
+        if (!checkRule(rule)) {
+            allValid = false;
+        }
+    });
+
+    return allValid;
+}
+
+RULES.forEach(function (rule) {
+    rule.field.addEventListener("input", function () {
+        checkRule(rule);
+    });
+    rule.field.addEventListener("blur", function () {
+        checkRule(rule);
+    });
+});
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    RULES.forEach(function (rule) {
+        rule.field.closest(".field").classList.add("checked");
+    });
+
+    if (validateForm()) {
+        resultBox.textContent = "✓ Đăng ký thành công cho " + fullNameInput.value.trim() + ".";
+        resultBox.className = "form-result ok";
+        form.reset();
+        RULES.forEach(function (rule) {
+            const wrapper = rule.field.closest(".field");
+            wrapper.classList.remove("valid", "invalid", "checked");
+            wrapper.querySelector(".feedback").textContent = "";
+        });
+    } else {
+        resultBox.textContent = "✗ Vui lòng sửa các ô được đánh dấu đỏ.";
+        resultBox.className = "form-result error";
+    }
+});
