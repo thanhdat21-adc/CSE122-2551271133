@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 16 — Danh sách việc cần làm</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="todo-card">
+        <header class="todo-header">
+            <h1>Danh sách việc cần làm</h1>
+            <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.</p>
+        </header>
+
+        <section class="todo-entry">
+            <label class="visually-hidden" for="taskInput">Nội dung công việc</label>
+            <input type="text" id="taskInput" placeholder="Nhập việc cần làm...">
+            <button type="button" id="addButton">Thêm</button>
+        </section>
+
+        <ul class="task-list" id="taskList"></ul>
+
+        <footer class="task-summary" id="taskSummary">Còn 0 việc chưa hoàn thành</footer>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
