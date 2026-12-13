@@ -1,6 +1,6 @@
 body { margin: 0; background: #FAF3E0; font-family: "Times New Roman", serif; color: #222; padding: 30px 16px; }
 h1 { color: #E65100; font-size: 26px; text-align: left; }
-.newletter { width: 900px; max-width: 100%; margin: 0 auto; }
+.newsletter { width: 900px; max-width: 100%; margin: 0 auto; }
 .layout { display: grid; grid-template-columns: 220px 1fr; gap: 24px; }
 .dish-image { align-self: center; }
 .dish-image img { max-width: 100%; border-radius: 8px; }
