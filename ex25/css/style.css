@@ -1,0 +1,6 @@
+body { background-color: #f8f9fa; }
+.hero-card { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+.card-img-top { height: 220px; object-fit: cover; }
+.card-text { color: #495057; }
+.site-footer { background-color: #212529; color: #ffffff; }
+.site-footer p { font-size: 0.95rem; }
