@@ -38,7 +38,7 @@ function renderCalendar(date) {
     outMonth.textContent = "Tháng " + (date.getMonth() + 1);
     outDay.textContent = date.getDate();
     outWeekday.textContent = WEEKDAYS[date.getDay()];
-    outGreeting.textContent = buildGreeting(date.getHours());
+    outGreeting.textContent = buildGreeting(new Date().getHours());
 }
 
 function showNotice(text) {
@@ -66,7 +66,8 @@ function printCalendar() {
     }
 
     if (date.getDate() !== day || date.getMonth() !== month - 1 || date.getFullYear() !== year) {
-        showNotice("Ngày " + day + "/" + month + "/" + year + " không tồn tại — đang hiển thị ngày gần nhất.");
+        showNotice("Ngày " + day + "/" + month + "/" + year + " không tồn tại — lịch chuyển sang " +
+            date.getDate() + "/" + (date.getMonth() + 1) + "/" + date.getFullYear() + ".");
     } else {
         showNotice("");
     }
