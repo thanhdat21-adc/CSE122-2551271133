@@ -65,13 +65,37 @@ https://thanhdat21-adc.github.io/CSE122-2551271133/exNN/index.html
 
 ## Kết quả mẫu
 
-| Bài 12 — In lịch | Bài 14 — 6 kỳ quan | Bài 20 — CSS3 filter |
-| --- | --- | --- |
-| ![Bài 12](docs/screenshots/ex12-calendar.png) | ![Bài 14](docs/screenshots/ex14-wonders.png) | ![Bài 20](docs/screenshots/ex20-css3-filters.png) |
+Ảnh chụp từ Chrome ở bề rộng 1280 px, lưu trong `docs/screenshots/`.
 
-| Bài 23 — Hover gallery | Bài 25 — Bootstrap |
+**Chương 2 — JavaScript**
+
+| Bài 12 — In lịch | Bài 13 — Đồng hồ GIF | Bài 14 — 6 kỳ quan | Bài 15 — Máy tính |
+| --- | --- | --- | --- |
+| ![12](docs/screenshots/ex12-calendar.png) | ![13](docs/screenshots/ex13-digital-clock.png) | ![14](docs/screenshots/ex14-wonders.png) | ![15](docs/screenshots/ex15-calculator.png) |
+
+| Bài 16 — To-do | Bài 17 — Validate form |
 | --- | --- |
-| ![Bài 23](docs/screenshots/ex23-hover-gallery.png) | ![Bài 25](docs/screenshots/ex25-bootstrap-travel.png) |
+| ![16](docs/screenshots/ex16-todo-list.png) | ![17](docs/screenshots/ex17-form-validation.png) |
+
+**Chương 3 — CSS3 nâng cao**
+
+| Bài 18 — Drop cap | Bài 19 — Float | Bài 20 — Filter | Bài 21 — Grid 4 vùng |
+| --- | --- | --- | --- |
+| ![18](docs/screenshots/ex18-drop-cap.png) | ![19](docs/screenshots/ex19-float-article.png) | ![20](docs/screenshots/ex20-css3-filters.png) | ![21](docs/screenshots/ex21-four-region-layout.png) |
+
+| Bài 22 — Dark mode | Bài 23 — Hover gallery | Bài 24 — Pricing |
+| --- | --- | --- |
+| ![22](docs/screenshots/ex22-dark-theme.png) | ![23](docs/screenshots/ex23-hover-gallery.png) | ![24](docs/screenshots/ex24-pricing-cards.png) |
+
+**Chương 4 — Bootstrap 5**
+
+| Bài 25 — Landing | Bài 26 — Form | Bài 27 — Modal/Accordion |
+| --- | --- | --- |
+| ![25](docs/screenshots/ex25-bootstrap-travel.png) | ![26](docs/screenshots/ex26-bootstrap-form.png) | ![27](docs/screenshots/ex27-cards-modals-accordion.png) |
+
+| Bài 28 — Carousel/Tabs | Bài 29 — Table | Bài 30 — Dashboard |
+| --- | --- | --- |
+| ![28](docs/screenshots/ex28-carousel-tabs.png) | ![29](docs/screenshots/ex29-student-table.png) | ![30](docs/screenshots/ex30-dashboard.png) |
 
 ## Quy ước kỹ thuật
 
