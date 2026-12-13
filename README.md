@@ -52,7 +52,7 @@ Trang khuyến mãi (Bài 7) — bố cục hai cột, khối "Cách thức nh�
 - **HTML5 ngữ nghĩa**: `header`, `nav`, `main`, `section`, `article`, `aside`, `figure`, `footer`; không dàn trang bằng `<table>`, không dùng `<font>`.
 - **CSS tách riêng** trong `css/style.css`; mọi tệp HTML đều có `<meta charset="UTF-8">` và `<meta name="viewport">`.
 - **Tên lớp / định danh bằng tiếng Anh**, viết kiểu kebab-case (`.promo-wrapper`, `.col-left`, `.two-columns`, `.how-to-redeem`…).
-- **Responsive**: mỗi bài có `@media` để tự gom về một cột trên màn hình hẹp.
+- **Responsive**: các bài tự viết CSS đều có `@media` để gom về một cột trên màn hình hẹp; bài 25–30 dùng lưới `col-md-*` / `table-responsive` của Bootstrap.
 - **Hỗ trợ giao diện tối**: các bài có thẻ nội dung nổi trên nền trang bổ sung `@media (prefers-color-scheme: dark)` để làm chìm nền, không đổi màu khối nội dung.
 - Màu sắc, cỡ chữ và bố cục lấy theo bảng "Gợi ý giải" và hình minh hoạ trong `DE_BAI_SINH_VIEN.pdf`.
 
