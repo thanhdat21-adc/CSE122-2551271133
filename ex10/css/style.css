@@ -14,3 +14,8 @@ button { padding: 10px 24px; border: none; border-radius: 8px; cursor: pointer; 
 .submit-button { background: #0f766e; color: #FFFFFF; }
 .reset-button { background: #e2e8f0; }
 @media (max-width:600px){.two-column-row{grid-template-columns:1fr}}
+
+/* Giao diện tối: chỉ làm nền trang chìm, nội dung trong thẻ giữ nguyên */
+@media (prefers-color-scheme: dark) {
+  body { background: #111827; }
+}
