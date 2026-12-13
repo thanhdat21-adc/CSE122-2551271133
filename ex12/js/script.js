@@ -1,0 +1,89 @@
+// Bài 12 — In lịch: đọc Ngày/Tháng/Năm, dựng đối tượng Date rồi hiển thị kết quả.
+
+const WEEKDAYS = [
+    "Chủ nhật",
+    "Thứ hai",
+    "Thứ ba",
+    "Thứ tư",
+    "Thứ năm",
+    "Thứ sáu",
+    "Thứ bảy"
+];
+
+const outYear = document.getElementById("outYear");
+const outMonth = document.getElementById("outMonth");
+const outDay = document.getElementById("outDay");
+const outWeekday = document.getElementById("outWeekday");
+const outGreeting = document.getElementById("outGreeting");
+const form = document.getElementById("dateForm");
+const dayInput = document.getElementById("day");
+const monthInput = document.getElementById("month");
+const yearInput = document.getElementById("year");
+
+function buildGreeting(hours) {
+    if (hours < 11) {
+        return "Chào buổi sáng!";
+    }
+    if (hours < 13) {
+        return "Chào buổi trưa!";
+    }
+    if (hours < 18) {
+        return "Chào buổi chiều!";
+    }
+    return "Chào buổi tối!";
+}
+
+function renderCalendar(date) {
+    outYear.textContent = date.getFullYear();
+    outMonth.textContent = "Tháng " + (date.getMonth() + 1);
+    outDay.textContent = date.getDate();
+    outWeekday.textContent = WEEKDAYS[date.getDay()];
+    outGreeting.textContent = buildGreeting(date.getHours());
+}
+
+function showNotice(text) {
+    let notice = document.getElementById("notice");
+
+    if (!notice) {
+        notice = document.createElement("p");
+        notice.id = "notice";
+        notice.className = "message";
+        form.parentNode.insertBefore(notice, form);
+    }
+
+    notice.textContent = text;
+}
+
+function printCalendar() {
+    const day = Number(dayInput.value);
+    const month = Number(monthInput.value);
+    const year = Number(yearInput.value);
+    const date = new Date(year, month - 1, day);
+
+    if (!day || !month || !year || Number.isNaN(date.getTime())) {
+        showNotice("Vui lòng nhập đủ Ngày, Tháng, Năm hợp lệ.");
+        return;
+    }
+
+    if (date.getDate() !== day || date.getMonth() !== month - 1 || date.getFullYear() !== year) {
+        showNotice("Ngày " + day + "/" + month + "/" + year + " không tồn tại — đang hiển thị ngày gần nhất.");
+    } else {
+        showNotice("");
+    }
+
+    renderCalendar(date);
+}
+
+// Mở trang: lấy ngày hiện tại làm giá trị mặc định.
+(function useTodayAsDefault() {
+    const today = new Date();
+    dayInput.value = today.getDate();
+    monthInput.value = today.getMonth() + 1;
+    yearInput.value = today.getFullYear();
+    renderCalendar(today);
+})();
+
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    printCalendar();
+});
