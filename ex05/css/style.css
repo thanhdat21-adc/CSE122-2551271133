@@ -1,5 +1,5 @@
 body { margin: 0; font-family: "Times New Roman", serif; color: #222; padding: 30px 16px; }
-.newletter { width: 860px; max-width: 100%; margin: 0 auto; }
+.newsletter { width: 860px; max-width: 100%; margin: 0 auto; }
 .two-columns { display: grid; grid-template-columns: 220px 1fr; gap: 24px; }
 .rose { align-self: center; }
 .rose img { max-width: 100%; border-radius: 8px; }
