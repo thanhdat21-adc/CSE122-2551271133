@@ -9,3 +9,8 @@ body { margin: 0; background: #eceff3; font-family: "Segoe UI", sans-serif; padd
 .chip { background: #e3f0ff; color: #0d3f7a; padding: 6px 16px; border-radius: 20px; }
 .links a { color: #1565C0; }
 @media (max-width:640px){.cv-card{grid-template-columns:1fr}}
+
+/* Giao diện tối: chỉ làm nền trang chìm, nội dung trong thẻ giữ nguyên */
+@media (prefers-color-scheme: dark) {
+  body { background: #111827; }
+}
