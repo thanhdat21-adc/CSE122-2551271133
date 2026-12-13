@@ -5,3 +5,8 @@ h1 { color: #D40000; background: #FFD9E6; }
 .red  { color: #D40000; font-style: italic; }
 hr { border: none; border-top: 2px solid #0033CC; width: 55%; }
 @media (max-width:600px){.poem{padding:16px;margin:16px auto}}
+
+/* Giao diện tối: chỉ làm nền trang chìm, nội dung trong thẻ giữ nguyên */
+@media (prefers-color-scheme: dark) {
+  body { background: #1F2430; }
+}
