@@ -1,0 +1,18 @@
+body { background-color: #f4f5f7; }
+.page-header h1 { color: #212529; }
+.total-badge { font-size: 0.95rem; }
+.student-table {
+  background-color: #ffffff;
+  --bs-table-striped-bg: #f8f9fa;
+  --bs-table-hover-bg: #e9ecef;
+}
+.student-table thead th {
+  background-color: #212529;
+  color: #ffffff;
+  border-bottom: 0;
+  white-space: nowrap;
+}
+.student-table td, .student-table th { padding: 0.9rem 1rem; }
+.score-cell { font-weight: 600; }
+.page-nav .page-link { color: #0d6efd; }
+.page-item.active .page-link { background-color: #0d6efd; border-color: #0d6efd; color: #ffffff; }
