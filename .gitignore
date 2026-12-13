@@ -1,0 +1,16 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Nhật ký / tệp tạm
+*.log
+*.tmp
+*.swp
+
+# Trình soạn thảo
+.vscode/
+.idea/
+
+# Nền tảng
+node_modules/
