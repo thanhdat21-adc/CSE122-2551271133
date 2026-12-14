@@ -1,14 +1,6 @@
 // Bài 12 — In lịch: đọc Ngày/Tháng/Năm, dựng đối tượng Date rồi hiển thị kết quả.
 
-const WEEKDAYS = [
-    "Chủ nhật",
-    "Thứ hai",
-    "Thứ ba",
-    "Thứ tư",
-    "Thứ năm",
-    "Thứ sáu",
-    "Thứ bảy"
-];
+const WEEKDAY_FORMAT = new Intl.DateTimeFormat("vi-VN", { weekday: "long" });
 
 const outYear = document.getElementById("outYear");
 const outMonth = document.getElementById("outMonth");
@@ -33,11 +25,19 @@ function buildGreeting(hours) {
     return "Chào buổi tối!";
 }
 
+function capitalize(text) {
+    return text.charAt(0).toUpperCase() + text.slice(1).toLowerCase();
+}
+
+function weekdayName(date) {
+    return capitalize(WEEKDAY_FORMAT.format(date));
+}
+
 function renderCalendar(date) {
     outYear.textContent = date.getFullYear();
     outMonth.textContent = "Tháng " + (date.getMonth() + 1);
     outDay.textContent = date.getDate();
-    outWeekday.textContent = WEEKDAYS[date.getDay()];
+    outWeekday.textContent = weekdayName(date);
     outGreeting.textContent = buildGreeting(new Date().getHours());
 }
 
