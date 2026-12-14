@@ -39,14 +39,15 @@ Gõ ngày – tháng – năm rồi bấm **In lịch**, ví dụ `24 / 12 / 202
 
 - **HTML5**: `main` / `section` / `form`, `label for`, `aria-live`.
 - **CSS**: `background: url("../images/Nen.gif") repeat`, `border-radius`, `box-shadow`, `display: flex` + `flex-wrap` + `gap` cho hàng nhập liệu, `@media (max-width: 768px)`.
-- **JavaScript**: `new Date()`, `getFullYear()`, `getMonth()`, `getDate()`, `getDay()`, `getHours()`; mảng `WEEKDAYS`; `addEventListener("submit")`, `preventDefault()`.
+- **JavaScript**: `new Date()`, `getFullYear()`, `getMonth()`, `getDate()`; `Intl.DateTimeFormat("vi-VN", { weekday: "long" })` để lấy tên thứ; `addEventListener("submit")`, `preventDefault()`.
 
 ## Cách script hoạt động
 
 1. `useTodayAsDefault()` — IIFE điền sẵn ngày hôm nay vào ba ô nhập.
-2. `renderCalendar(date)` — viết năm, tháng, ngày, thứ và tô màu ô lịch.
-3. `buildGreeting(hours)` — `<11` buổi sáng, `<13` buổi trưa, `<18` buổi chiều, còn lại buổi tối.
-4. `printCalendar()` — nếu ngày không hợp lệ (ví dụ 31/02), JavaScript để trình duyệt tự đẩy sang ngày kế tiếp rồi hiện dòng thông báo qua `showNotice()`.
+2. `weekdayName(date)` — gọi `Intl.DateTimeFormat("vi-VN", { weekday: "long" })`, `capitalize()` viết hoa chữ cái đầu để ra "Thứ năm".
+3. `renderCalendar(date)` — viết năm, tháng, ngày, thứ và tô màu ô lịch.
+4. `buildGreeting(hours)` — `<11` buổi sáng, `<13` buổi trưa, `<18` buổi chiều, còn lại buổi tối.
+5. `printCalendar()` — nếu ngày không hợp lệ (ví dụ 31/02), JavaScript để trình duyệt tự đẩy sang ngày kế tiếp rồi hiện dòng thông báo qua `showNotice()`.
 
 ## Đối chiếu yêu cầu đề bài
 

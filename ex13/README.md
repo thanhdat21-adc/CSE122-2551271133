@@ -34,7 +34,7 @@ Mở `ex13/index.html` bằng trình duyệt. Không cần server hay Internet. 
 
 - **HTML5**: `main` / `section`, `aria-label` cho khối đồng hồ.
 - **CSS**: `border-radius`, `background: #000`, `.clock img { height: 52px }`, `.clock img.colon { height: 44px }`, `@media` cho màn hẹp.
-- **JavaScript**: `Date`, `createElement`, `appendChild`, `setInterval(fn, 1000)`, `textContent`.
+- **JavaScript**: `Date`, `createElement`, `appendChild`, `setInterval(fn, 1000)`, `textContent`, `new Image()` để preloading ảnh.
 
 ## Cách script hoạt động
 
@@ -43,6 +43,7 @@ Mở `ex13/index.html` bằng trình duyệt. Không cần server hay Internet. 
 3. `renderClock(now)` — xoá nội dung cũ (`clock.textContent = ""`) rồi ghép lại 6 số + 2 dấu hai chấm.
 4. `buildGreeting(hours)` — "Chào buổi sáng / trưa / chiều / tối".
 5. `setInterval` gọi `renderClock(new Date())` mỗi 1000 ms.
+6. Đầu script tạo `new Image()` cho `00.gif`–`09.gif` và `haicham.gif` để nạp sẵn vào bộ nhớ đệm — nhờ đó mỗi giây nhảy số không bị nháy ảnh.
 
 ## Đối chiếu yêu cầu đề bài
 

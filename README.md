@@ -80,8 +80,8 @@ Cột **Demo trực tuyến** trong bảng dưới đây trỏ tới GitHub Page
 | `ex09` | Hồ sơ cá nhân (CV Online) | Grid `280px 1fr`, gradient `#1565C0`, kỹ năng dạng chip | [Xem ex09](https://thanhdat21-adc.github.io/CSE122-2551271133/ex09/) |
 | `ex10` | Trang liên hệ (Form HTML) | `fieldset`/`label`, `input`/`select`/`textarea`/`checkbox`, Grid `1fr 1fr` | [Xem ex10](https://thanhdat21-adc.github.io/CSE122-2551271133/ex10/) |
 | `ex11` | Thư viện ảnh Việt Nam | Chủ đề tối, Grid `repeat(3, 1fr)`, `figure`/`figcaption` đều nhau | [Xem ex11](https://thanhdat21-adc.github.io/CSE122-2551271133/ex11/) |
-| `ex12` | In lịch theo Ngày – Tháng – Năm | `new Date(y, m, d)`, `getDay()` + mảng thứ, validate ngày tràn tháng, `addEventListener("submit")` | [Xem ex12](https://thanhdat21-adc.github.io/CSE122-2551271133/ex12/) |
-| `ex13` | Đồng hồ số bằng ảnh GIF | LED `00.gif`–`09.gif` + `haicham.gif`, `Math.floor(n/10)` & `n%10`, `setInterval`, `createElement` | [Xem ex13](https://thanhdat21-adc.github.io/CSE122-2551271133/ex13/) |
+| `ex12` | In lịch theo Ngày – Tháng – Năm | `new Date(y, m, d)`, `Intl.DateTimeFormat("vi-VN", {weekday:"long"})`, validate ngày tràn tháng, `addEventListener("submit")` | [Xem ex12](https://thanhdat21-adc.github.io/CSE122-2551271133/ex12/) |
+| `ex13` | Đồng hồ số bằng ảnh GIF | LED `00.gif`–`09.gif` + `haicham.gif`, `Math.floor(n/10)` & `n%10`, `setInterval`, preloading `new Image()` | [Xem ex13](https://thanhdat21-adc.github.io/CSE122-2551271133/ex13/) |
 | `ex14` | 6 kỳ quan thiên nhiên Việt Nam | Grid `repeat(3, 1fr)`, `:nth-child(even)` lệch so le, ảnh 185 px `object-fit: cover` | [Xem ex14](https://thanhdat21-adc.github.io/CSE122-2551271133/ex14/) |
 | `ex15` | Máy tính bỏ túi | Grid 4 cột + `span 2`, màn LCD `#022c22`/`#4ade80`, recursive-descent parser (không `eval`), hỗ trợ bàn phím | [Xem ex15](https://thanhdat21-adc.github.io/CSE122-2551271133/ex15/) |
 | `ex16` | Danh sách việc cần làm | CRUD mảng trạng thái, event delegation, đếm việc còn lại, checkbox `appearance: none` | [Xem ex16](https://thanhdat21-adc.github.io/CSE122-2551271133/ex16/) |
