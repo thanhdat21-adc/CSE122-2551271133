@@ -1,13 +1,29 @@
 /* Bài 17 — Kiểm tra biểu mẫu bằng JavaScript + biểu thức chính quy */
 
+:root {
+    --page-bg: #FFF7ED;
+    --card-bg: #FFFFFF;
+    --card-border: #FED7AA;
+    --brand: #C2410C;
+    --brand-dark: #9A3412;
+    --ink: #1F2937;
+    --ink-soft: #6B7280;
+    --label: #374151;
+    --input-ink: #111827;
+    --input-border: #E5E7EB;
+    --bad: #DC2626;
+    --bad-bg: #FEF2F2;
+    --good: #16A34A;
+}
+
 body {
     margin: 0;
     padding: 46px 16px;
     min-height: 100vh;
     box-sizing: border-box;
-    background: #FFF7ED;
+    background: var(--page-bg);
     font-family: "Segoe UI", Arial, sans-serif;
-    color: #1F2937;
+    color: var(--ink);
 }
 
 .form-card {
@@ -15,21 +31,21 @@ body {
     max-width: 100%;
     margin: 0 auto;
     padding: 34px 38px 38px;
-    border: 1px solid #FED7AA;
-    border-radius: 14px;
-    background: #FFFFFF;
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    background: var(--card-bg);
     box-shadow: 0 16px 38px rgba(194, 65, 12, 0.10);
 }
 
 .form-header h1 {
     margin: 0;
-    color: #C2410C;
+    color: var(--brand);
     font-size: 28px;
 }
 
 .form-header p {
     margin: 8px 0 26px;
-    color: #6B7280;
+    color: var(--ink-soft);
     font-size: 17px;
 }
 
@@ -44,7 +60,7 @@ body {
     margin-bottom: 8px;
     font-size: 16px;
     font-weight: 600;
-    color: #374151;
+    color: var(--label);
 }
 
 .field input {
@@ -53,16 +69,21 @@ body {
     padding: 14px 16px;
     font-size: 17px;
     font-family: inherit;
-    color: #111827;
-    border: 2px solid #E5E7EB;
+    color: var(--input-ink);
+    border: 2px solid var(--input-border);
     border-radius: 10px;
-    background: #FFFFFF;
+    background: var(--card-bg);
     transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .field input:focus {
     outline: none;
-    border-color: #C2410C;
+    border-color: var(--brand);
+}
+
+.field input:focus-visible {
+    outline: 3px solid rgba(194, 65, 12, 0.35);
+    outline-offset: 1px;
 }
 
 .feedback {
@@ -72,20 +93,20 @@ body {
 }
 
 .field.invalid input {
-    border-color: #DC2626;
-    background: #FEF2F2;
+    border-color: var(--bad);
+    background: var(--bad-bg);
 }
 
 .field.invalid .feedback {
-    color: #DC2626;
+    color: var(--bad);
 }
 
 .field.valid input {
-    border-color: #16A34A;
+    border-color: var(--good);
 }
 
 .field.valid .feedback {
-    color: #16A34A;
+    color: var(--good);
 }
 
 /* --- Nút gửi --- */
@@ -96,15 +117,20 @@ body {
     padding: 16px;
     font-size: 19px;
     font-family: inherit;
-    color: #FFFFFF;
-    background: #C2410C;
+    color: var(--card-bg);
+    background: var(--brand);
     border: none;
     border-radius: 12px;
     cursor: pointer;
 }
 
 .submit-button:hover {
-    background: #9A3412;
+    background: var(--brand-dark);
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid rgba(194, 65, 12, 0.45);
+    outline-offset: 2px;
 }
 
 .form-result {
@@ -116,11 +142,11 @@ body {
 }
 
 .form-result.ok {
-    color: #16A34A;
+    color: var(--good);
 }
 
 .form-result.error {
-    color: #DC2626;
+    color: var(--bad);
 }
 
 /* --- Responsive --- */
@@ -136,7 +162,19 @@ body {
 }
 
 @media (prefers-color-scheme: dark) {
-    body {
-        background: #1C1917;
+    :root {
+        --page-bg: #1C1917;
+        --card-bg: #262220;
+        --card-border: #7C2D12;
+        --brand: #FB923C;
+        --brand-dark: #F97316;
+        --ink: #F5F5F4;
+        --ink-soft: #A8A29E;
+        --label: #D6D3D1;
+        --input-ink: #F5F5F4;
+        --input-border: #44403C;
+        --bad: #F87171;
+        --bad-bg: #3F1D1D;
+        --good: #4ADE80;
     }
 }
