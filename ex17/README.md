@@ -12,9 +12,10 @@ Chương 2 — Lập trình JavaScript. Form đăng ký tự kiểm tra từng �
 
 ```
 ex17/
-├── index.html      # form 4 trường + vùng kết quả
-├── css/style.css   # thẻ kem, viền đỏ khi sai, viền xanh khi đúng
-└── js/script.js    # bảng RULES + checkRule / validateForm
+├── index.html        # form 4 trường + vùng kết quả
+├── css/style.css     # thẻ kem, viền đỏ khi sai, viền xanh khi đúng
+├── js/script.js      # bảng RULES + checkRule / validateForm
+└── images/preview.png  # ảnh chụp kết quả (đề yêu cầu thư mục images/)
 ```
 
 ## Cách chạy
@@ -60,7 +61,7 @@ Mở `ex17/index.html` bằng trình duyệt. Thử để trống họ tên, nh�
 
 ## Kết quả
 
-![Bài 17 — kiểm tra biểu mẫu bằng JavaScript](../docs/screenshots/ex17-form-validation.png)
+![Bài 17 — kiểm tra biểu mẫu bằng JavaScript](images/preview.png)
 
 ## Tác giả & Liên hệ
 
