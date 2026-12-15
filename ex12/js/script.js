@@ -11,13 +11,12 @@ const form = document.getElementById("dateForm");
 const dayInput = document.getElementById("day");
 const monthInput = document.getElementById("month");
 const yearInput = document.getElementById("year");
+const notice = document.getElementById("notice");
 
+// Mốc giờ theo đề: < 12h sáng, 12h–17h chiều, từ 18h tối.
 function buildGreeting(hours) {
-    if (hours < 11) {
+    if (hours < 12) {
         return "Chào buổi sáng!";
-    }
-    if (hours < 13) {
-        return "Chào buổi trưa!";
     }
     if (hours < 18) {
         return "Chào buổi chiều!";
@@ -42,16 +41,8 @@ function renderCalendar(date) {
 }
 
 function showNotice(text) {
-    let notice = document.getElementById("notice");
-
-    if (!notice) {
-        notice = document.createElement("p");
-        notice.id = "notice";
-        notice.className = "message";
-        form.parentNode.insertBefore(notice, form);
-    }
-
     notice.textContent = text;
+    notice.hidden = text === "";
 }
 
 function printCalendar() {
@@ -76,7 +67,7 @@ function printCalendar() {
 }
 
 // Mở trang: lấy ngày hiện tại làm giá trị mặc định.
-(function useTodayAsDefault() {
+(() => {
     const today = new Date();
     dayInput.value = today.getDate();
     monthInput.value = today.getMonth() + 1;
@@ -84,7 +75,7 @@ function printCalendar() {
     renderCalendar(today);
 })();
 
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", (event) => {
     event.preventDefault();
     printCalendar();
 });
