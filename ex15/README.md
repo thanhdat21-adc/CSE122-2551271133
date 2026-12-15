@@ -13,9 +13,10 @@ Chương 2 — Lập trình JavaScript. Bàn phím 4 cột, màn hình hiển th
 
 ```
 ex15/
-├── index.html      # màn hình + 19 nút bấm
-├── css/style.css   # vỏ tối, màn hình xanh lá, lưới 4 cột
-└── js/script.js    # parser đệ quy (recursive descent)
+├── index.html        # màn hình + 19 nút bấm
+├── css/style.css     # vỏ tối, màn hình xanh lá, lưới 4 cột
+├── js/script.js      # parser đệ quy (recursive descent)
+└── images/preview.png  # ảnh chụp kết quả (đề yêu cầu thư mục images/)
 ```
 
 ## Cách chạy
@@ -62,7 +63,7 @@ Mở `ex15/index.html` bằng trình duyệt, bấm chuột hoặc gõ số, `+ 
 
 ## Kết quả
 
-![Bài 15 — máy tính bỏ túi](../docs/screenshots/ex15-calculator.png)
+![Bài 15 — máy tính bỏ túi](images/preview.png)
 
 ## Tác giả & Liên hệ
 
