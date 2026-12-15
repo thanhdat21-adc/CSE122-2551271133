@@ -36,7 +36,7 @@ function loadTasks() {
     }
 
     if (!Array.isArray(saved) || !saved.every(isTask)) {
-        return DEFAULT_TASKS.map(function (task) {
+        return DEFAULT_TASKS.map((task) => {
             return { id: task.id, text: task.text, done: task.done };
         });
     }
@@ -56,13 +56,13 @@ function persist() {
 }
 
 function findTask(id) {
-    return tasks.find(function (task) {
+    return tasks.find((task) => {
         return task.id === id;
     });
 }
 
 function updateSummary() {
-    const remaining = tasks.filter(function (task) {
+    const remaining = tasks.filter((task) => {
         return !task.done;
     }).length;
 
@@ -105,7 +105,7 @@ function render() {
         note.textContent = "Chưa có công việc nào.";
         taskList.appendChild(note);
     } else {
-        tasks.forEach(function (task) {
+        tasks.forEach((task) => {
             taskList.appendChild(createTaskItem(task));
         });
     }
@@ -130,14 +130,14 @@ function addTask() {
 
 addButton.addEventListener("click", addTask);
 
-taskInput.addEventListener("keydown", function (event) {
+taskInput.addEventListener("keydown", (event) => {
     if (event.key === "Enter") {
         addTask();
     }
 });
 
 // Một lần nghe sự kiện cho cả danh sách — phần tử thêm sau vẫn hoạt động.
-taskList.addEventListener("click", function (event) {
+taskList.addEventListener("click", (event) => {
     const item = event.target.closest(".task-item");
 
     if (!item) {
@@ -151,7 +151,7 @@ taskList.addEventListener("click", function (event) {
     }
 
     if (event.target.classList.contains("task-delete")) {
-        tasks = tasks.filter(function (other) {
+        tasks = tasks.filter((other) => {
             return other.id !== task.id;
         });
         persist();
@@ -164,7 +164,7 @@ taskList.addEventListener("click", function (event) {
     }
 });
 
-taskList.addEventListener("change", function (event) {
+taskList.addEventListener("change", (event) => {
     if (!event.target.classList.contains("task-check")) {
         return;
     }
@@ -179,7 +179,7 @@ taskList.addEventListener("change", function (event) {
 });
 
 tasks = loadTasks();
-nextId = Math.max(0, ...tasks.map(function (task) {
+nextId = Math.max(0, ...tasks.map((task) => {
     return task.id;
 })) + 1;
 render();
