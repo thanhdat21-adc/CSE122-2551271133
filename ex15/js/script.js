@@ -44,14 +44,9 @@ function evaluate(raw) {
         while (current() === "*" || current() === "/" || current() === "%") {
             const operator = src[pos++];
             const right = parseFactor();
-
-            if (operator === "*") {
-                value = value * right;
-            } else if (operator === "/") {
-                value = value / right;
-            } else {
-                value = value % right;
-            }
+            value = operator === "*" ? value * right
+                : operator === "/" ? value / right
+                : value % right;
         }
 
         return value;
@@ -70,15 +65,8 @@ function evaluate(raw) {
             return value;
         }
 
-        if (current() === "-") {
-            pos++;
-            return -parseFactor();
-        }
-
-        if (current() === "+") {
-            pos++;
-            return parseFactor();
-        }
+        if (current() === "-") { pos++; return -parseFactor(); }
+        if (current() === "+") { pos++; return parseFactor(); }
 
         const start = pos;
 
@@ -112,10 +100,6 @@ function formatNumber(value) {
     return String(Math.round(value * 1e10) / 1e10);
 }
 
-function showNotice(text) {
-    resultEl.textContent = text;
-}
-
 function showExpression(text) {
     expressionEl.textContent = text === "" ? " " : text;
 }
@@ -138,18 +122,12 @@ function appendValue(value) {
     const last = expression.slice(-1);
     const isOperator = /[+*/%-]/.test(value);
 
-    if (!isOperator || last === "" || last === "(") {
-        expression += value;
-        return;
-    }
-
     // Hai phép tính liền nhau: phép tính mới thay thế phép tính cũ.
-    if (/[+*/%-]/.test(last)) {
+    if (isOperator && /[+*/%-]/.test(last)) {
         expression = expression.slice(0, -1) + value;
-        return;
+    } else {
+        expression += value;
     }
-
-    expression += value;
 }
 
 function toggleParenthesis() {
@@ -169,7 +147,7 @@ function calculate() {
         resultEl.textContent = answer;
         expression = answer;
     } catch (error) {
-        showNotice("Lỗi");
+        resultEl.textContent = "Lỗi";
         expressionEl.textContent = pretty(expression);
     }
 }
@@ -205,10 +183,7 @@ keypad.addEventListener("click", function (event) {
 document.addEventListener("keydown", function (event) {
     const key = event.key;
 
-    if (/^[0-9.]$/.test(key) || /^[+\-*/%]$/.test(key)) {
-        appendValue(key);
-        refresh();
-    } else if (key === "(" || key === ")") {
+    if (/^[0-9.+\-*/%()]$/.test(key)) {
         appendValue(key);
         refresh();
     } else if (key === "Enter" || key === "=") {
