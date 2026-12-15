@@ -2,37 +2,37 @@
 
 const WONDERS = [
     {
-        image: "images/1-vinh-ha-long.jpg",
+        image: "images/1-vinh-ha-long.jpg", size: [1280, 855],
         alt: "Vịnh Hạ Long với hàng nghìn đảo đá vôi",
         title: "1. Vịnh Hạ Long",
         blurb: "Gần 2.000 đảo đá vôi, Di sản thiên nhiên thế giới, thuộc Quảng Ninh."
     },
     {
-        image: "images/2-son-doong.jpg",
+        image: "images/2-son-doong.jpg", size: [768, 1024],
         alt: "Hang Sơn Đoòng",
         title: "2. Hang Sơn Đoòng",
         blurb: "Hang động tự nhiên lớn nhất thế giới, thuộc Quảng Bình."
     },
     {
-        image: "images/3-thac-ban-gioc.jpg",
+        image: "images/3-thac-ban-gioc.jpg", size: [1280, 960],
         alt: "Thác Bản Giốc",
         title: "3. Thác Bản Giốc",
         blurb: "Thác nước đẹp nhất Việt Nam, nằm ở Cao Bằng."
     },
     {
-        image: "images/4-fansipan.jpg",
+        image: "images/4-fansipan.jpg", size: [1280, 854],
         alt: "Đỉnh Fansipan trong biển mây",
         title: "4. Fansipan",
         blurb: "“Mái nhà Đông Dương”, cao 3.147 m, thuộc Lào Cai."
     },
     {
-        image: "images/5-mekong.jpg",
+        image: "images/5-mekong.jpg", size: [1280, 853],
         alt: "Đời sống trên sông ở đồng bằng sông Cửu Long",
         title: "5. Đồng bằng sông Cửu Long",
         blurb: "Vựa lúa, mật vườn sông nước trù phú miền Nam."
     },
     {
-        image: "images/6-phong-nha.jpg",
+        image: "images/6-phong-nha.jpg", size: [1280, 763],
         alt: "Động Phong Nha",
         title: "6. Động Phong Nha",
         blurb: "Hệ thống hang động kỳ vĩ, Di sản thiên nhiên thế giới."
@@ -51,6 +51,9 @@ function buildCard(wonder) {
     const image = document.createElement("img");
     image.src = wonder.image;
     image.alt = wonder.alt;
+    image.width = wonder.size[0];
+    image.height = wonder.size[1];
+    image.loading = "lazy";
     photo.appendChild(image);
 
     const body = document.createElement("div");
@@ -78,7 +81,7 @@ grid.textContent = "";
 // Ghép cả 6 thẻ một lần để trình duyệt chỉ reflow một lượt.
 const fragment = document.createDocumentFragment();
 
-WONDERS.forEach(function (wonder) {
+WONDERS.forEach((wonder) => {
     fragment.appendChild(buildCard(wonder));
 });
 
