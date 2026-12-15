@@ -47,7 +47,7 @@ Mở `ex16/index.html` bằng trình duyệt. Gõ nội dung vào ô "Nhập vi�
 | --- | --- |
 | `cse122.ex16.tasks` | Mảng JSON `[{ id, text, done }]` |
 
-- `loadTasks()` đọc khoá trên; nếu trống, JSON hỏng, không phải mảng, hoặc phần tử thiếu字段 `id`/`text`/`done` thì quay về ba công việc mẫu trong `DEFAULT_TASKS`.
+- `loadTasks()` đọc khoá trên; nếu trống, JSON hỏng, không phải mảng, hoặc phần tử thiếu một trong ba trường `id`/`text`/`done` thì quay về ba công việc mẫu trong `DEFAULT_TASKS`.
 - `nextId` tính từ `Math.max` của id đã lưu nên không trùng khoá sau khi tải lại.
 - Mọi lần thêm / tick / xoá đi qua `persist()`: ghi `localStorage` rồi `render()`.
 - `setItem` bọc `try/catch`; khi trình duyệt chặn lưu (chế độ ẩn danh) dòng tổng kết đổi thành "không lưu được".
@@ -66,3 +66,15 @@ Mở `ex16/index.html` bằng trình duyệt. Gõ nội dung vào ô "Nhập vi�
 
 - Đề bài không bắt buộc `localStorage`; thêm để danh sách không mất khi tải lại và có nội dung demo trong video OBS.
 - Muốn xoá sạch dữ liệu: DevTools → Application → Local storage → bỏ khoá `cse122.ex16.tasks`.
+
+## Kết quả
+
+![Bài 16 — danh sách việc cần làm](../docs/screenshots/ex16-todo-list.png)
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, HK I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex16/

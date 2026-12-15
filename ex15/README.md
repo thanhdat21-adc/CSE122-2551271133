@@ -59,3 +59,15 @@ Mở `ex15/index.html` bằng trình duyệt, bấm chuột hoặc gõ số, `+ 
 ## Ghi chú
 
 - `10 ÷ 3` hiển thị `3.3333333333`; `5 ÷ 0` hiển thị `Lỗi`; `0.1 + 0.2` ra `0.3` nhờ làm tròn ở `formatNumber`.
+
+## Kết quả
+
+![Bài 15 — máy tính bỏ túi](../docs/screenshots/ex15-calculator.png)
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, HK I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex15/

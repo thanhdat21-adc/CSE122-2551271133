@@ -55,3 +55,15 @@ Mở `ex13/index.html` bằng trình duyệt. Không cần server hay Internet. 
 ## Ghi chú
 
 - Tên ảnh định dạng hai chữ số (`00.gif` … `09.gif`), viết hoa/thường và phần mở rộng phải khớp tuyệt đối vì máy chủ GitHub phân biệt chữ hoa thường.
+
+## Kết quả
+
+![Bài 13 — đồng hồ số chạy theo giây](../docs/screenshots/ex13-digital-clock.png)
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, HK I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex13/

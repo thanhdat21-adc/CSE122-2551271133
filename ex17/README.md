@@ -57,3 +57,15 @@ Mở `ex17/index.html` bằng trình duyệt. Thử để trống họ tên, nh�
 ## Ghi chú
 
 - Trang không gửi dữ liệu đi đâu cả (`preventDefault`), nên không cần backend.
+
+## Kết quả
+
+![Bài 17 — kiểm tra biểu mẫu bằng JavaScript](../docs/screenshots/ex17-form-validation.png)
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, HK I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex17/

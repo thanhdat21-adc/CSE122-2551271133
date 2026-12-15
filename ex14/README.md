@@ -69,3 +69,15 @@ Mở `ex14/index.html` bằng trình duyệt — không cần server, không c�
 - HTML vẫn giữ sáu thẻ tĩnh để trang xem được khi tắt JavaScript; script xoá và dựng lại từ `WONDERS` nên nội dung chỉ hiển thị một lần.
 - Đổi tên kỳ quan hay thêm ảnh chỉ cần sửa mảng `WONDERS`, còn phần HTML tĩnh nên cập nhật song song.
 - `:nth-child(even)` vẫn đúng với thẻ tạo động vì bộ đếm tính theo vị trí thật trong DOM.
+
+## Kết quả
+
+![Bài 14 — sáu kỳ quan thiên nhiên Việt Nam](../docs/screenshots/ex14-wonders.png)
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, HK I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex14/
