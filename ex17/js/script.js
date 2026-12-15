@@ -12,28 +12,28 @@ const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const RULES = [
     {
         field: fullNameInput,
-        isValid: function (value) {
+        isValid: (value) => {
             return value.trim().length > 0;
         },
         message: "Họ tên không được để trống"
     },
     {
         field: emailInput,
-        isValid: function (value) {
+        isValid: (value) => {
             return EMAIL_PATTERN.test(value.trim());
         },
         message: "Email không hợp lệ (thiếu tên miền)"
     },
     {
         field: passwordInput,
-        isValid: function (value) {
+        isValid: (value) => {
             return value.length >= 6;
         },
         message: "Mật khẩu phải có ít nhất 6 ký tự"
     },
     {
         field: confirmInput,
-        isValid: function (value) {
+        isValid: (value) => {
             return value.length > 0 && value === passwordInput.value;
         },
         message: "Xác nhận mật khẩu chưa khớp"
@@ -69,7 +69,7 @@ function checkRule(rule) {
 function validateForm() {
     let allValid = true;
 
-    RULES.forEach(function (rule) {
+    RULES.forEach((rule) => {
         if (!checkRule(rule)) {
             allValid = false;
         }
@@ -78,19 +78,19 @@ function validateForm() {
     return allValid;
 }
 
-RULES.forEach(function (rule) {
-    rule.field.addEventListener("input", function () {
+RULES.forEach((rule) => {
+    rule.field.addEventListener("input", () => {
         checkRule(rule);
     });
-    rule.field.addEventListener("blur", function () {
+    rule.field.addEventListener("blur", () => {
         checkRule(rule);
     });
 });
 
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    RULES.forEach(function (rule) {
+    RULES.forEach((rule) => {
         rule.field.closest(".field").classList.add("checked");
     });
 
@@ -98,7 +98,7 @@ form.addEventListener("submit", function (event) {
         resultBox.textContent = "✓ Đăng ký thành công cho " + fullNameInput.value.trim() + ".";
         resultBox.className = "form-result ok";
         form.reset();
-        RULES.forEach(function (rule) {
+        RULES.forEach((rule) => {
             const wrapper = rule.field.closest(".field");
             wrapper.classList.remove("valid", "invalid", "checked");
             wrapper.querySelector(".feedback").textContent = "";
