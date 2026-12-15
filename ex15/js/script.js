@@ -152,7 +152,7 @@ function calculate() {
     }
 }
 
-keypad.addEventListener("click", function (event) {
+keypad.addEventListener("click", (event) => {
     const key = event.target.closest("button");
 
     if (!key) {
@@ -180,7 +180,7 @@ keypad.addEventListener("click", function (event) {
 });
 
 // Gõ phím cũng dùng được.
-document.addEventListener("keydown", function (event) {
+document.addEventListener("keydown", (event) => {
     const key = event.key;
 
     if (/^[0-9.+\-*/%()]$/.test(key)) {
