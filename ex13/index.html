@@ -3,20 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 13 CSE122: đồng hồ số hh:mm:ss chạy mỗi giây bằng setInterval, chữ số vẽ bằng ảnh GIF.">
+    <meta name="author" content="Vũ Thành Đạt — 2551271133">
     <title>Bài 13 — Đồng hồ số</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main class="wrapper">
-        <section class="clock-frame" aria-label="Đồng hồ số">
-            <div class="clock" id="clock"></div>
-        </section>
+        <h1 class="visually-hidden">Đồng hồ số điện tử thời gian thực</h1>
 
-        <section class="greeting-card">
-            <p class="greeting" id="greeting">Chào buổi sáng</p>
-        </section>
+        <div class="stage">
+            <section class="clock-frame" role="timer" aria-label="Đồng hồ số">
+                <div class="clock" id="clock"></div>
+            </section>
+
+            <section class="greeting-card">
+                <p class="greeting" id="greeting">Chào buổi sáng</p>
+            </section>
+        </div>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
