@@ -71,6 +71,10 @@ function buildCard(wonder) {
     return card;
 }
 
+// Sáu thẻ có sẵn trong HTML để trang vẫn xem được khi tắt JavaScript;
+// script vẽ lại từ mảng dữ liệu nên phải xoá bản tĩnh trước, tránh trùng lặp.
+grid.textContent = "";
+
 // Ghép cả 6 thẻ một lần để trình duyệt chỉ reflow một lượt.
 const fragment = document.createDocumentFragment();
 
