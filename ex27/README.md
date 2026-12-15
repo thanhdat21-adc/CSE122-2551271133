@@ -13,8 +13,9 @@ Chương 4 — Bootstrap 5. Trang "Danh lam thắng cảnh Việt Nam": lưới 
 
 ```
 ex27/
-├── index.html      # 3 card + 3 modal + accordion
+├── index.html      # 3 card + accordion + chỗ trống #modalRoot
 ├── css/style.css   # chiều cao ảnh card, màu tiêu đề
+├── js/script.js    # mảng PLACES rồi dựng 3 modal bằng DOM API
 └── images/         # 2-son-doong.jpg, 5-mekong.jpg, 6-phong-nha.jpg
 ```
 
@@ -26,7 +27,7 @@ Cần Internet cho CDN Bootstrap 5.3.3. Mở `ex27/index.html`, bấm nút đỏ
 
 | id | Loại | Gắn với |
 | --- | --- | --- |
-| `#sonDoongModal` `#mekongModal` `#phongNhaModal` | modal | nút `data-bs-target` trong card, nhãn qua `#sonDoongLabel`… |
+| `#sonDoongModal` `#mekongModal` `#phongNhaModal` | modal | `js/script.js` tạo trong `#modalRoot`, nhãn qua `#sonDoongModalLabel`… |
 | `#travelAccordion` | accordion | `data-bs-parent="#travelAccordion"` |
 | `#experiencePanel` | panel | mục "Kinh nghiệm du lịch" |
 | `#costPanel` | panel | mục "Chi phí dự kiến" |
@@ -53,4 +54,5 @@ Cần Internet cho CDN Bootstrap 5.3.3. Mở `ex27/index.html`, bấm nút đỏ
 ## Ghi chú
 
 - Modal và accordion **bắt buộc** nạp `bootstrap.bundle.min.js`; thiếu script thì nút bấm không có tác dụng.
-- Không có `js/script.js` riêng — toàn bộ tương tác do Bootstrap đảm nhiệm.
+- `js/script.js` chỉ dựng nội dung modal từ mảng `PLACES` bằng `createElement` + `textContent`; mọi hiệu ứng mở/đóng vẫn do Bootstrap đảm nhiệm.
+- Dựng modal bằng JS giúp `index.html` gọn dưới 4.900 ký tự, tránh bị cắt tệp khi chấm.
