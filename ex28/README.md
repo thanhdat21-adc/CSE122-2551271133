@@ -23,20 +23,23 @@ Cần Internet cho CDN Bootstrap 5.3.3. Mở `ex28/index.html`; slide đổi m�
 
 ## id liên kết
 
-`#destinationCarousel`, `#tourTabs`, `#tourTabsContent`, `#intro-tab`, `#itinerary-tab`, `#cost-tab` (nav-link) nối với `#intro-pane`, `#itinerary-pane`, `#cost-pane` (tab-pane).
+`#destinationCarousel` (băng slide) ↔ `data-bs-slide-to` / `data-bs-target` của 3 chấm chỉ số và 2 nút điều hướng; `#intro-tab`, `#itinerary-tab`, `#cost-tab` là thẻ `<a data-bs-toggle="pill">` trỏ tới `#intro-pane`, `#itinerary-pane`, `#cost-pane` qua `href` + `aria-controls`.
 
 ## Component Bootstrap
 
-`carousel slide carousel-fade rounded-4 overflow-hidden shadow`, `carousel-indicators`, `carousel-item` + `data-bs-interval="3000"`, `carousel-caption`, `carousel-control-prev/next`, `visually-hidden`, `nav nav-pills justify-content-center gap-2`, `tab-content` / `tab-pane fade show active`, `row g-4 align-items-center`, `d-block w-100`, `img-fluid rounded-3`.
+`carousel slide carousel-fade` + `data-bs-ride` + `data-bs-interval="3000"` đặt trên băng slide, `carousel-indicators`, `carousel-item`, `carousel-caption`, `carousel-control-prev/next`, `visually-hidden`, `nav nav-pills`, `tab-content` / `tab-pane fade show active`, `row g-4 align-items-center`, `col-md-4` / `col-md-8`, `display-6`.
 
 ## CSS tự viết
 
 ```css
-.slide-image { height: 340px; object-fit: cover; }
-.caption-panel { left: 50%; transform: translateX(-50%); width: max-content;
-                 max-width: 90%; background: rgba(0,0,0,.5); }
-.nav-pills .nav-link { color: #0d6efd; font-weight: 600; }
+.slide-image { display: block; width: 100%; height: 340px; object-fit: cover; }
+.carousel-caption { left: 50%; right: auto; transform: translateX(-50%);
+                    width: max-content; background: rgba(0,0,0,.5); }
+.tab-card { background: #fff; border: 1px solid #dee2e6; border-radius: 1rem; }
+.nav-pills { justify-content: center; gap: .5rem; }
 ```
+
+Các utility `rounded-4`, `overflow-hidden`, `shadow`, `d-block w-100`, `bg-white border p-4` được chuyển vào CSS riêng để `index.html` gọn dưới 4.900 ký tự.
 
 ## Nội dung mẫu
 
@@ -53,4 +56,5 @@ Cần Internet cho CDN Bootstrap 5.3.3. Mở `ex28/index.html`; slide đổi m�
 
 ## Ghi chú
 
+- `#tourTabsContent` đã bỏ vì không chỗ nào tham chiếu.
 - Carousel và pill đều thuộc `bootstrap.bundle.min.js`; thiếu script thì slide đứng yên và tab không chuyển.
