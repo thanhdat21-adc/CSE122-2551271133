@@ -13,7 +13,7 @@ Chương 2 — Lập trình JavaScript/CSS bố cục. Sáu thẻ kỳ quan đư
 
 ```
 ex14/
-├── index.html      # header + đoạn giới thiệu + lưới rỗng #wonderGrid
+├── index.html      # header + đoạn giới thiệu + 6 thẻ tĩnh trong #wonderGrid
 ├── css/style.css   # màu xanh lá, lưới 3 cột, so le
 ├── js/script.js    # mảng WONDERS + buildCard() + ghép bằng fragment
 └── images/         # 1-vinh-ha-long.jpg … 6-phong-nha.jpg
@@ -21,7 +21,7 @@ ex14/
 
 ## Cách chạy
 
-Mở `ex14/index.html` bằng trình duyệt — không cần server, không cần Internet. Sáu thẻ xuất hiện sau khi `js/script.js` chạy.
+Mở `ex14/index.html` bằng trình duyệt — không cần server, không cần Internet. Sáu thẻ hiện ngay từ HTML; khi JavaScript chạy, script vẽ lại đúng sáu thẻ đó từ mảng dữ liệu.
 
 ## Các khối trên trang
 
@@ -44,7 +44,8 @@ Mở `ex14/index.html` bằng trình duyệt — không cần server, không c�
 
 1. `WONDERS` — mảng 6 phần tử, mỗi phần tử có `image`, `alt`, `title`, `blurb`.
 2. `buildCard(wonder)` — tạo `article.wonder-card` gồm `figure.wonder-photo > img` và `div.wonder-body > h2 + p`; chữ đưa vào bằng `textContent` nên không sợ chèn HTML.
-3. Vòng lặp `forEach` ghép cả sáu thẻ vào một `DocumentFragment`, rồi `grid.appendChild(fragment)` một lần — trình duyệt chỉ reflow một lượt thay vì sáu.
+3. `grid.textContent = ""` — xoá sáu thẻ tĩnh để không bị nhân đôi.
+4. Vòng lặp `forEach` ghép cả sáu thẻ vào một `DocumentFragment`, rồi `grid.appendChild(fragment)` một lần — trình duyệt chỉ reflow một lượt thay vì sáu.
 
 ## Nội dung sáu thẻ
 
@@ -60,10 +61,11 @@ Mở `ex14/index.html` bằng trình duyệt — không cần server, không c�
 - [x] Bố cục lưới 3 cột, 6 ô.
 - [x] Thẻ chẵn/lẻ lệch nhau theo gợi ý "so le".
 - [x] Ảnh cắt đều bằng `object-fit`, không biến dạng.
-- [x] Nội dung dựng từ dữ liệu JavaScript, không lặp HTML.
+- [x] Nội dung dựng lại từ dữ liệu JavaScript bằng `DocumentFragment`.
 - [x] Không dàn trang bằng `<table>`, không inline style.
 
 ## Ghi chú
 
-- Tắt JavaScript thì lưới trống, vì thẻ do `js/script.js` tạo ra.
+- HTML vẫn giữ sáu thẻ tĩnh để trang xem được khi tắt JavaScript; script xoá và dựng lại từ `WONDERS` nên nội dung chỉ hiển thị một lần.
+- Đổi tên kỳ quan hay thêm ảnh chỉ cần sửa mảng `WONDERS`, còn phần HTML tĩnh nên cập nhật song song.
 - `:nth-child(even)` vẫn đúng với thẻ tạo động vì bộ đếm tính theo vị trí thật trong DOM.
