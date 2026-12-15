@@ -25,6 +25,8 @@ function appendImage(src, extraClass) {
     const image = document.createElement("img");
     image.src = src;
     image.alt = "";
+    image.width = 16;
+    image.height = 21;
 
     if (extraClass) {
         image.className = extraClass;
@@ -33,12 +35,10 @@ function appendImage(src, extraClass) {
     clock.appendChild(image);
 }
 
+// Cùng mốc giờ với bài 12: < 12h sáng, 12h–17h chiều, từ 18h tối.
 function buildGreeting(hours) {
-    if (hours < 11) {
+    if (hours < 12) {
         return "Chào buổi sáng";
-    }
-    if (hours < 13) {
-        return "Chào buổi trưa";
     }
     if (hours < 18) {
         return "Chào buổi chiều";
@@ -49,22 +49,14 @@ function buildGreeting(hours) {
 function renderClock(now) {
     clock.textContent = "";
 
-    digitImages(now.getHours()).forEach(function (src) {
-        appendImage(src);
-    });
+    digitImages(now.getHours()).forEach((src) => appendImage(src));
     appendImage(COLON_IMAGE, "colon");
-    digitImages(now.getMinutes()).forEach(function (src) {
-        appendImage(src);
-    });
+    digitImages(now.getMinutes()).forEach((src) => appendImage(src));
     appendImage(COLON_IMAGE, "colon");
-    digitImages(now.getSeconds()).forEach(function (src) {
-        appendImage(src);
-    });
+    digitImages(now.getSeconds()).forEach((src) => appendImage(src));
 
     greeting.textContent = buildGreeting(now.getHours());
 }
 
 renderClock(new Date());
-setInterval(function () {
-    renderClock(new Date());
-}, 1000);
+setInterval(() => renderClock(new Date()), 1000);
