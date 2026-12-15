@@ -71,6 +71,11 @@ function buildCard(wonder) {
     return card;
 }
 
+// Ghép cả 6 thẻ một lần để trình duyệt chỉ reflow một lượt.
+const fragment = document.createDocumentFragment();
+
 WONDERS.forEach(function (wonder) {
-    grid.appendChild(buildCard(wonder));
+    fragment.appendChild(buildCard(wonder));
 });
+
+grid.appendChild(fragment);
