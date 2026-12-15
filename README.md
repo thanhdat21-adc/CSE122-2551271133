@@ -21,7 +21,7 @@ cse122-2551271133/
 ├── ex11/  index.html, css/style.css, images/ (1-vinh-ha-long.jpg … 6-phong-nha.jpg)
 ├── ex12/  index.html, css/style.css, js/script.js, images/Nen.gif
 ├── ex13/  index.html, css/style.css, js/script.js, images/ (00.gif–09.gif, haicham.gif)
-├── ex14/  index.html, css/style.css, images/ (1-vinh-ha-long.jpg … 6-phong-nha.jpg)
+├── ex14/  index.html, css/style.css, js/script.js, images/ (1-vinh-ha-long.jpg … 6-phong-nha.jpg)
 ├── ex15/  index.html, css/style.css, js/script.js
 ├── ex16/  index.html, css/style.css, js/script.js
 ├── ex17/  index.html, css/style.css, js/script.js
@@ -82,7 +82,7 @@ Cột **Demo trực tuyến** trong bảng dưới đây trỏ tới GitHub Page
 | `ex11` | Thư viện ảnh Việt Nam | Chủ đề tối, Grid `repeat(3, 1fr)`, `figure`/`figcaption` đều nhau | [Xem ex11](https://thanhdat21-adc.github.io/CSE122-2551271133/ex11/) |
 | `ex12` | In lịch theo Ngày – Tháng – Năm | `new Date(y, m, d)`, `Intl.DateTimeFormat("vi-VN", {weekday:"long"})`, validate ngày tràn tháng, `addEventListener("submit")` | [Xem ex12](https://thanhdat21-adc.github.io/CSE122-2551271133/ex12/) |
 | `ex13` | Đồng hồ số bằng ảnh GIF | LED `00.gif`–`09.gif` + `haicham.gif`, `Math.floor(n/10)` & `n%10`, `setInterval`, preloading `new Image()` | [Xem ex13](https://thanhdat21-adc.github.io/CSE122-2551271133/ex13/) |
-| `ex14` | 6 kỳ quan thiên nhiên Việt Nam | Grid `repeat(3, 1fr)`, `:nth-child(even)` lệch so le, ảnh 185 px `object-fit: cover` | [Xem ex14](https://thanhdat21-adc.github.io/CSE122-2551271133/ex14/) |
+| `ex14` | 6 kỳ quan thiên nhiên Việt Nam | Mảng dữ liệu + `createElement` + `DocumentFragment`, Grid `repeat(3, 1fr)`, `:nth-child(even)` lệch so le, ảnh 185 px `object-fit: cover` | [Xem ex14](https://thanhdat21-adc.github.io/CSE122-2551271133/ex14/) |
 | `ex15` | Máy tính bỏ túi | Grid 4 cột + `span 2`, màn LCD `#022c22`/`#4ade80`, recursive-descent parser (không `eval`), hỗ trợ bàn phím | [Xem ex15](https://thanhdat21-adc.github.io/CSE122-2551271133/ex15/) |
 | `ex16` | Danh sách việc cần làm | CRUD mảng trạng thái, event delegation, đếm việc còn lại, checkbox `appearance: none` | [Xem ex16](https://thanhdat21-adc.github.io/CSE122-2551271133/ex16/) |
 | `ex17` | Kiểm tra biểu mẫu bằng JavaScript | `submit`/`input`/`blur`, RegExp email, đối chiếu mật khẩu, feedback `#16a34a` / `#dc2626` | [Xem ex17](https://thanhdat21-adc.github.io/CSE122-2551271133/ex17/) |
