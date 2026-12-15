@@ -13,9 +13,10 @@ Chương 2 — Lập trình JavaScript. Thêm / đánh dấu xong / xoá công v
 
 ```
 ex16/
-├── index.html      # header, ô nhập, danh sách rỗng, footer tổng kết
-├── css/style.css   # thẻ tím, gạch ngang khi xong
-└── js/script.js    # thêm / toggle / xoá + lưu localStorage
+├── index.html        # header, ô nhập, danh sách rỗng, footer tổng kết
+├── css/style.css     # thẻ tím, gạch ngang khi xong
+├── js/script.js      # thêm / toggle / xoá + lưu localStorage
+└── images/preview.png  # ảnh chụp kết quả (đề yêu cầu thư mục images/)
 ```
 
 ## Cách chạy
@@ -69,7 +70,7 @@ Mở `ex16/index.html` bằng trình duyệt. Gõ nội dung vào ô "Nhập vi�
 
 ## Kết quả
 
-![Bài 16 — danh sách việc cần làm](../docs/screenshots/ex16-todo-list.png)
+![Bài 16 — danh sách việc cần làm](images/preview.png)
 
 ## Tác giả & Liên hệ
 
