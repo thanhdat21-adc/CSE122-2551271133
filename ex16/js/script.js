@@ -1,17 +1,59 @@
-// Bài 16 — To-do list: thêm, xoá, đổi trạng thái và đếm việc còn lại (không tải lại trang).
+// Bài 16 — To-do list: thêm, xoá, đổi trạng thái, đếm việc còn lại và lưu bằng localStorage.
 
 const taskList = document.getElementById("taskList");
 const taskInput = document.getElementById("taskInput");
 const addButton = document.getElementById("addButton");
 const taskSummary = document.getElementById("taskSummary");
 
-let tasks = [
+const STORAGE_KEY = "cse122.ex16.tasks";
+
+const DEFAULT_TASKS = [
     { id: 1, text: "Đọc chương HTML5 cơ bản", done: true },
     { id: 2, text: "Làm bài tập CSS Grid", done: false },
     { id: 3, text: "Quay video OBS nộp bài", done: false }
 ];
 
-let nextId = 4;
+let tasks = [];
+let nextId = 1;
+let canStore = true;
+
+function isTask(task) {
+    return task !== null
+        && typeof task === "object"
+        && Number.isFinite(task.id)
+        && typeof task.text === "string"
+        && typeof task.done === "boolean";
+}
+
+// Giá trị lưu có thể hỏng hoặc bị sửa tay trong DevTools nên phải kiểm tra cấu trúc trước khi dùng.
+function loadTasks() {
+    let saved = null;
+
+    try {
+        saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
+    } catch (error) {
+        saved = null;
+    }
+
+    if (!Array.isArray(saved) || !saved.every(isTask)) {
+        return DEFAULT_TASKS.map(function (task) {
+            return { id: task.id, text: task.text, done: task.done };
+        });
+    }
+
+    return saved;
+}
+
+function persist() {
+    try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+        canStore = true;
+    } catch (error) {
+        canStore = false;
+    }
+
+    render();
+}
 
 function findTask(id) {
     return tasks.find(function (task) {
@@ -24,9 +66,10 @@ function updateSummary() {
         return !task.done;
     }).length;
 
-    taskSummary.textContent = remaining === 0
+    taskSummary.textContent = (remaining === 0
         ? "Tất cả công việc đã hoàn thành 🎉"
-        : "Còn " + remaining + " việc chưa hoàn thành";
+        : "Còn " + remaining + " việc chưa hoàn thành")
+        + " · " + (canStore ? "đã lưu trên máy" : "không lưu được");
 }
 
 function createTaskItem(task) {
@@ -82,7 +125,7 @@ function addTask() {
     nextId++;
     taskInput.value = "";
     taskInput.focus();
-    render();
+    persist();
 }
 
 addButton.addEventListener("click", addTask);
@@ -111,13 +154,13 @@ taskList.addEventListener("click", function (event) {
         tasks = tasks.filter(function (other) {
             return other.id !== task.id;
         });
-        render();
+        persist();
         return;
     }
 
     if (event.target.classList.contains("task-text")) {
         task.done = !task.done;
-        render();
+        persist();
     }
 });
 
@@ -131,8 +174,12 @@ taskList.addEventListener("change", function (event) {
 
     if (task) {
         task.done = event.target.checked;
-        render();
+        persist();
     }
 });
 
+tasks = loadTasks();
+nextId = Math.max(0, ...tasks.map(function (task) {
+    return task.id;
+})) + 1;
 render();
