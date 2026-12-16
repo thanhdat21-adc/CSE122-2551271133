@@ -23,6 +23,18 @@ ex16/
 
 Mở `ex16/index.html` bằng trình duyệt. Gõ nội dung vào ô "Nhập việc cần làm..." rồi bấm **Thêm** (hoặc phím Enter), tick để hoàn thành, bấm nút xoá ở cuối dòng. Không cần Internet.
 
+```bash
+# Cách 1 — mở trực tiếp: nhấp đúp vào ex16/index.html
+
+# Cách 2 — chạy bằng Node (cần Node.js đã cài):
+git clone https://github.com/thanhdat21-adc/CSE122-2551271133.git
+cd CSE122-2551271133
+npx serve .            # rồi mở http://localhost:3000/ex16/
+
+# Cách 3 — VS Code: cài extension "Live Server",
+# chuột phải ex16/index.html → "Open with Live Server"
+```
+
 ## Các khối trên trang
 
 | Selector / id | Vai trò |
