@@ -1,4 +1,5 @@
 // Bài 15 — Máy tính đơn giản: nhập bằng nút bấm, tự tính biểu thức (không dùng eval).
+"use strict";
 
 const expressionEl = document.getElementById("expression");
 const resultEl = document.getElementById("result");
