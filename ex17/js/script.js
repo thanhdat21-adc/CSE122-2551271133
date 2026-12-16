@@ -88,6 +88,14 @@ RULES.forEach((rule) => {
     });
 });
 
+// Đổi mật khẩu sau khi đã nhập ô xác nhận thì phải kiểm lại ô đó, nếu không "khớp" sẽ thành sai.
+const confirmRule = RULES.find((rule) => rule.field === confirmInput);
+passwordInput.addEventListener("input", () => {
+    if (confirmInput.closest(".field").classList.contains("checked")) {
+        checkRule(confirmRule);
+    }
+});
+
 form.addEventListener("submit", (event) => {
     event.preventDefault();
 
