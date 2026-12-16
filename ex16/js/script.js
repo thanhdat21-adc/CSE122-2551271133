@@ -80,17 +80,17 @@ function createTaskItem(task) {
 
     const checkbox = document.createElement("input");
     checkbox.type = "checkbox";
-    checkbox.className = "task-check";
+    checkbox.className = "task-check o-kiem";
     checkbox.checked = task.done;
     checkbox.setAttribute("aria-label", "Đánh dấu " + task.text + " đã hoàn thành");
 
     const label = document.createElement("span");
-    label.className = "task-text";
+    label.className = "task-text ten-viec";
     label.textContent = task.text;
 
     const deleteButton = document.createElement("button");
     deleteButton.type = "button";
-    deleteButton.className = "task-delete";
+    deleteButton.className = "task-delete nut-xoa";
     deleteButton.textContent = "Xoá";
 
     item.append(checkbox, label, deleteButton);
