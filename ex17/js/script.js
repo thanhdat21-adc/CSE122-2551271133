@@ -1,4 +1,5 @@
 // Bài 17 — Kiểm tra biểu mẫu: biểu thức chính quy + thông báo lỗi dưới ô sai.
+"use strict";
 
 const form = document.getElementById("registerForm");
 const resultBox = document.getElementById("formResult");
