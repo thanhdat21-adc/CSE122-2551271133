@@ -1,4 +1,5 @@
 // Bài 16 — To-do list: thêm, xoá, đổi trạng thái, đếm việc còn lại và lưu bằng localStorage.
+"use strict";
 
 const taskList = document.getElementById("taskList");
 const taskInput = document.getElementById("taskInput");
