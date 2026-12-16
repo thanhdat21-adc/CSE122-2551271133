@@ -7,14 +7,14 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="todo-card" aria-label="Ứng dụng danh sách việc cần làm">
+    <main class="todo-card ung-dung" aria-label="Ứng dụng danh sách việc cần làm">
         <header class="todo-header">
             <h1>Danh sách việc cần làm</h1>
             <p>Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript, danh sách tự lưu vào
                 <code>localStorage</code> nên tắt máy mở lại vẫn còn.</p>
         </header>
 
-        <section class="todo-entry">
+        <section class="todo-entry thanh-nhap">
             <label class="visually-hidden" for="taskInput">Nội dung công việc</label>
             <input type="text" id="taskInput" placeholder="Nhập việc cần làm...">
             <button type="button" id="addButton">Thêm</button>
@@ -22,7 +22,7 @@
 
         <ul class="task-list" id="taskList"></ul>
 
-        <footer class="task-summary" id="taskSummary" aria-live="polite">Còn 0 việc chưa hoàn thành</footer>
+        <footer class="task-summary chan-trang" id="taskSummary" aria-live="polite">Còn 0 việc chưa hoàn thành</footer>
     </main>
 
     <script src="js/script.js" defer></script>
