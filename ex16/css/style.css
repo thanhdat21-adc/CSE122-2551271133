@@ -26,7 +26,8 @@ body {
     color: var(--ink);
 }
 
-.todo-card {
+.todo-card,
+.ung-dung {
     width: 600px;
     max-width: 100%;
     margin: 0 auto;
@@ -57,7 +58,8 @@ body {
 
 /* --- Ô nhập --- */
 
-.todo-entry {
+.todo-entry,
+.thanh-nhap {
     display: flex;
     gap: 14px;
     padding: 26px 30px;
@@ -117,7 +119,8 @@ body {
     border-bottom: none;
 }
 
-.task-check {
+.task-check,
+.o-kiem {
     flex: none;
     width: 26px;
     height: 26px;
@@ -153,18 +156,21 @@ body {
     outline-offset: 2px;
 }
 
-.task-text {
+.task-text,
+.ten-viec {
     flex: 1;
     font-size: 18px;
     cursor: pointer;
 }
 
-.task-item.done .task-text {
+.task-item.done .task-text,
+.task-item.done .ten-viec {
     color: var(--ink-mute);
     text-decoration: line-through;
 }
 
-.task-delete {
+.task-delete,
+.nut-xoa {
     padding: 10px 20px;
     font-size: 16px;
     font-family: inherit;
@@ -188,7 +194,8 @@ body {
 
 /* --- Tổng kết --- */
 
-.task-summary {
+.task-summary,
+.chan-trang {
     padding: 22px 30px 28px;
     color: var(--ink-soft);
     font-size: 17px;
