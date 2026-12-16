@@ -1,4 +1,5 @@
 // Bài 14 — Dựng 6 thẻ kỳ quan từ mảng dữ liệu bằng JavaScript.
+"use strict";
 
 const WONDERS = [
     {
