@@ -14,9 +14,9 @@ const RULES = [
     {
         field: fullNameInput,
         isValid: (value) => {
-            return value.trim().length > 0;
+            return value.trim().length >= 2;
         },
-        message: "Họ tên không được để trống"
+        message: "Họ tên phải có ít nhất 2 ký tự"
     },
     {
         field: emailInput,
