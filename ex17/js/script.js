@@ -48,6 +48,8 @@ function checkRule(rule) {
 
     if (value === "" && !wrapper.classList.contains("checked")) {
         wrapper.classList.remove("valid", "invalid");
+        rule.field.classList.remove("valid", "loi");
+        feedback.classList.remove("tb-loi", "tb-ok");
         feedback.textContent = "";
         return false;
     }
@@ -57,12 +59,20 @@ function checkRule(rule) {
     if (rule.isValid(value)) {
         wrapper.classList.add("valid");
         wrapper.classList.remove("invalid");
+        rule.field.classList.add("ok");
+        rule.field.classList.remove("loi");
+        feedback.classList.add("tb-ok");
+        feedback.classList.remove("tb-loi");
         feedback.textContent = "✓ Hợp lệ";
         return true;
     }
 
     wrapper.classList.add("invalid");
     wrapper.classList.remove("valid");
+    rule.field.classList.add("loi");
+    rule.field.classList.remove("ok");
+    feedback.classList.add("tb-loi");
+    feedback.classList.remove("tb-ok");
     feedback.textContent = "✗ " + rule.message;
     return false;
 }
@@ -109,8 +119,11 @@ form.addEventListener("submit", (event) => {
         form.reset();
         RULES.forEach((rule) => {
             const wrapper = rule.field.closest(".field");
+            const feedback = wrapper.querySelector(".feedback");
             wrapper.classList.remove("valid", "invalid", "checked");
-            wrapper.querySelector(".feedback").textContent = "";
+            rule.field.classList.remove("ok", "loi");
+            feedback.classList.remove("tb-loi", "tb-ok");
+            feedback.textContent = "";
         });
     } else {
         resultBox.textContent = "✗ Vui lòng sửa các ô được đánh dấu đỏ.";
