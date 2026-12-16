@@ -109,6 +109,29 @@ body {
     color: var(--good);
 }
 
+/* Tên lớp theo đặc tả đề bài: input.loi / input.ok và div.tb-loi / div.tb-ok */
+
+.the-dk {
+    display: block;
+}
+
+.field input.loi {
+    border-color: var(--bad);
+    background: var(--bad-bg);
+}
+
+.field input.ok {
+    border-color: var(--good);
+}
+
+.feedback.tb-loi {
+    color: var(--bad);
+}
+
+.feedback.tb-ok {
+    color: var(--good);
+}
+
 /* --- Nút gửi --- */
 
 .submit-button {
