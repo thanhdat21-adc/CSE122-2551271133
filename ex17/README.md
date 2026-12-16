@@ -22,6 +22,18 @@ ex17/
 
 Mở `ex17/index.html` bằng trình duyệt. Thử để trống họ tên, nhập `an@example` (thiếu tên miền), mật khẩu dưới 6 ký tự, hoặc xác nhận mật khẩu lệch để xem thông báo lỗi. Không cần Internet.
 
+```bash
+# Cách 1 — mở trực tiếp: nhấp đúp vào ex17/index.html
+
+# Cách 2 — chạy bằng Node (cần Node.js đã cài):
+git clone https://github.com/thanhdat21-adc/CSE122-2551271133.git
+cd CSE122-2551271133
+npx serve .            # rồi mở http://localhost:3000/ex17/
+
+# Cách 3 — VS Code: cài extension "Live Server",
+# chuột phải ex17/index.html → "Open with Live Server"
+```
+
 ## Các khối trên trang
 
 | Selector / id | Vai trò |
