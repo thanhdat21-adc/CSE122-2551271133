@@ -74,3 +74,31 @@ body {
     opacity: 1;
     transform: translateY(-6px);
 }
+
+@media (max-width: 992px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 26px 14px 40px;
+    }
+
+    .gallery-title {
+        font-size: 1.8rem;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .photo-card {
+        height: 200px;
+    }
+
+    .photo-card img {
+        transform: none;
+    }
+}
