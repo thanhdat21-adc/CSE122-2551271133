@@ -20,6 +20,16 @@ ex24/
 
 Mở `ex24/index.html` bằng trình duyệt. Không có JavaScript, không cần Internet, không dùng ảnh.
 
+```bash
+# Cách 1: phục vụ tĩnh bằng Node
+git clone https://github.com/thanhdat21-adc/CSE122-2551271133.git
+cd CSE122-2551271133/ex24
+npx serve .
+
+# Cách 2: mở trực tiếp
+# Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
+```
+
 ## Ba gói
 
 | Gói | Nhãn | Giá | Điểm nổi bật |
