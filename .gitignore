@@ -16,7 +16,6 @@ desktop.ini
 node_modules/
 
 # Tạm gỡ khỏi repository (vẫn giữ trên máy) — xoá khối này rồi git add lại để đăng tiếp
-/ex24/
 /ex25/
 /ex26/
 /ex27/
