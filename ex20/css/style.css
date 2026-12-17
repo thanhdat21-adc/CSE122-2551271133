@@ -11,3 +11,19 @@ body {
     max-width: 900px;
     margin: 0 auto;
 }
+
+.photo-frame {
+    padding: 28px 28px 32px;
+    background: #1c2226;
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
+}
+
+.photo {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: 6px;
+    transition: filter 0.35s ease;
+}
