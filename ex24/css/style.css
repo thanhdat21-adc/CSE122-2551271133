@@ -62,3 +62,38 @@ body {
     transform: translateY(-26px);
     box-shadow: 0 26px 54px rgba(79, 70, 229, 0.34);
 }
+
+.plan-tag {
+    align-self: center;
+    padding: 8px 20px;
+    background: #eef2ff;
+    border-radius: 999px;
+    color: #4338ca;
+    font-size: 0.86rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.plan-name {
+    margin: 20px 0 12px;
+    color: #1e293b;
+    font-size: 1.75rem;
+}
+
+.plan-price {
+    margin: 0 0 26px;
+}
+
+.plan-amount {
+    color: #1e293b;
+    font-size: 3.3rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.plan-unit {
+    margin-left: 5px;
+    color: #64748b;
+    font-size: 1.05rem;
+}
