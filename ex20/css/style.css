@@ -114,3 +114,23 @@ body {
 .fx-alpha {
     opacity: 0.4;
 }
+
+/* --- Hiệu ứng transform + SVG filter --- */
+.fx-flip-h {
+    transform: scaleX(-1);
+}
+
+.fx-flip-v {
+    transform: scaleY(-1);
+}
+
+.fx-wave {
+    filter: url(#wave-filter);
+}
+
+.svg-defs {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
