@@ -31,3 +31,10 @@ body {
     gap: 34px;
     align-items: start;
 }
+
+.article-text p {
+    margin: 0 0 24px;
+    font-size: 1.3rem;
+    line-height: 1.75;
+    text-align: justify;
+}
