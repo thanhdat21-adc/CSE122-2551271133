@@ -86,3 +86,27 @@ body {
     color: #C62828;
     font-size: 1.9rem;
 }
+
+.sub-menu-box {
+    margin-bottom: 28px;
+    padding: 16px 24px;
+    background: #FFE082;
+    border-radius: 10px;
+}
+
+.sub-menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: #1f1f1f;
+    font-size: 1.12rem;
+}
+
+.sub-menu li::before {
+    content: "\2022";
+    margin-right: 9px;
+    font-weight: 700;
+}
