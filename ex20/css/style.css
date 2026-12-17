@@ -72,3 +72,45 @@ body {
     color: #ffffff;
     font-weight: 600;
 }
+
+/* --- Hiệu ứng CSS3 filter (grayscale / invert / glow / shadow / blur) --- */
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: invert(1) grayscale(1) contrast(1.7) brightness(1.15);
+}
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-glow {
+    filter: saturate(1.4) drop-shadow(0 0 16px rgba(255, 213, 79, 0.95));
+}
+
+.fx-shadow {
+    filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.65));
+}
+
+.fx-bold-shadow {
+    filter: drop-shadow(14px 14px 0 rgba(0, 0, 0, 0.95));
+}
+
+.fx-drop-shadow {
+    filter: drop-shadow(0 16px 20px rgba(0, 0, 0, 0.85));
+}
+
+.fx-blur {
+    filter: blur(3px);
+}
+
+.fx-mask {
+    opacity: 0.4;
+    filter: brightness(0);
+}
+
+.fx-alpha {
+    opacity: 0.4;
+}
