@@ -23,6 +23,17 @@ ex18/
 
 Mở `ex18/index.html` bằng trình duyệt. Không có JavaScript, không cần Internet.
 
+```bash
+# Cách 1: phục vụ tĩnh bằng Node
+git clone https://github.com/thanhdat21-adc/CSE122-2551271133.git
+cd CSE122-2551271133/ex18
+npx serve .
+
+# Cách 2: mở trực tiếp
+# Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
+```
+
+
 ## Các khối trên trang
 
 | Selector | Vai trò |
