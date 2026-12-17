@@ -10,6 +10,35 @@
 </head>
 <body>
   <main class="filter-page">
+    <section class="photo-frame">
+      <img id="rose-photo" class="photo" src="images/hoahong.gif" alt="Hoa hồng">
+      <div class="frame-caption">Special For You</div>
+    </section>
+
+    <nav class="filter-bar" id="filter-bar" aria-label="Thanh hiệu ứng ảnh">
+      <button type="button" class="filter-btn is-active" data-effect="gray">Gray</button>
+      <button type="button" class="filter-btn" data-effect="xray">Xray</button>
+      <button type="button" class="filter-btn" data-effect="invert">Invert</button>
+      <button type="button" class="filter-btn" data-effect="flip-h">FlipH</button>
+      <button type="button" class="filter-btn" data-effect="flip-v">FlipV</button>
+      <button type="button" class="filter-btn" data-effect="glow">Glow</button>
+      <button type="button" class="filter-btn" data-effect="shadow">Shadow</button>
+      <button type="button" class="filter-btn" data-effect="bold-shadow">Bold Shadow</button>
+      <button type="button" class="filter-btn" data-effect="drop-shadow">DropShadow</button>
+      <button type="button" class="filter-btn" data-effect="blur">Blur</button>
+      <button type="button" class="filter-btn" data-effect="wave">Wave</button>
+      <button type="button" class="filter-btn" data-effect="mask">Mask</button>
+      <button type="button" class="filter-btn" data-effect="alpha">Alpha</button>
+    </nav>
+
+    <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="wave-filter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.01 0.06" numOctaves="3" seed="7" result="noise"></feTurbulence>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="24" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+        </filter>
+      </defs>
+    </svg>
   </main>
 </body>
 </html>
