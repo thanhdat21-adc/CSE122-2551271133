@@ -73,3 +73,16 @@ body {
 .menu-list a:hover {
     background: rgba(0, 0, 0, 0.25);
 }
+
+/* --- Vùng 3: nội dung chính --- */
+.main-content {
+    grid-area: main;
+    padding: 28px 30px 46px;
+    background: #ffffff;
+}
+
+.section-title {
+    margin: 0 0 24px;
+    color: #C62828;
+    font-size: 1.9rem;
+}
