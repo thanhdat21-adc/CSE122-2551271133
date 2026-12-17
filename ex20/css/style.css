@@ -27,3 +27,16 @@ body {
     border-radius: 6px;
     transition: filter 0.35s ease;
 }
+
+.frame-caption {
+    margin-top: 22px;
+    background: linear-gradient(90deg, #f7e08a 0%, #d4a72c 50%, #b8860b 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    font-size: 2.4rem;
+    font-style: italic;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
