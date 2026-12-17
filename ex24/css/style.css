@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    padding: 50px 24px 70px;
+    background: #eef1f9;
+    color: #1e293b;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.pricing-page {
+    max-width: 1240px;
+    margin: 0 auto;
+}
