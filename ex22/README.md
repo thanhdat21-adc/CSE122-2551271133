@@ -22,6 +22,16 @@ ex22/
 
 Mở `ex22/index.html` bằng trình duyệt rồi bấm công tắc góc trên. Trang **mặc định ở chế độ TỐI** để khớp hình `Bai22.png`; bấm một lần để sang chế độ SÁNG. Không cần Internet.
 
+```bash
+# Cách 1: phục vụ tĩnh bằng Node
+git clone https://github.com/thanhdat21-adc/CSE122-2551271133.git
+cd CSE122-2551271133/ex22
+npx serve .
+
+# Cách 2: mở trực tiếp
+# Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
+```
+
 ## Bảng biến
 
 | Biến | Sáng (`:root`) | Tối (`body.toi`) |
