@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    padding: 40px 24px;
+    background: #fffdf5;
+    color: #212121;
+    font-family: "Times New Roman", Georgia, serif;
+}
+
+.article-page {
+    max-width: 1000px;
+    margin: 0 auto;
+}
