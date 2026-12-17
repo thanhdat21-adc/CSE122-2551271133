@@ -10,3 +10,17 @@ body {
     max-width: 1000px;
     margin: 0 auto;
 }
+
+.article-title {
+    margin: 0;
+    color: #E65100;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.article-subtitle {
+    margin: 6px 0 28px;
+    color: #E65100;
+    font-size: 1.45rem;
+    font-weight: 700;
+}
