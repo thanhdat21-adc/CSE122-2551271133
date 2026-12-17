@@ -129,3 +129,25 @@ body {
     line-height: 1.75;
     text-align: center;
 }
+
+/* --- Vùng 4: cột quảng cáo --- */
+.ads-column {
+    grid-area: ads;
+    padding: 22px 12px;
+    background: #ffffff;
+}
+
+.ad-item {
+    margin: 0 0 18px;
+    padding: 0;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.ad-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
