@@ -110,3 +110,22 @@ body {
     margin-right: 9px;
     font-weight: 700;
 }
+
+.content-card {
+    padding: 28px 32px 34px;
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+}
+
+.content-lead {
+    margin: 0 0 28px;
+    font-size: 1.15rem;
+}
+
+.content-lines {
+    margin: 0;
+    font-size: 1.15rem;
+    line-height: 1.75;
+    text-align: center;
+}
