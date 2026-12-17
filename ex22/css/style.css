@@ -77,3 +77,31 @@ body {
 body.toi .switch-knob {
     transform: translateX(32px);
 }
+
+.info-card {
+    margin-bottom: 26px;
+    padding: 26px 32px 30px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: background-color 0.45s ease, border-color 0.45s ease;
+}
+
+.card-title {
+    margin: 0 0 16px;
+    color: var(--accent);
+    font-size: 1.5rem;
+    transition: color 0.45s ease;
+}
+
+.info-card p {
+    margin: 0;
+    color: var(--text);
+    font-size: 1.3rem;
+    line-height: 1.6;
+}
+
+code {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 1.05em;
+}
