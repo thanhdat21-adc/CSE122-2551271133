@@ -44,3 +44,36 @@ body {
     font-size: 2.4rem;
     transition: color 0.45s ease;
 }
+
+.switch {
+    position: relative;
+    flex: 0 0 auto;
+    width: 66px;
+    height: 34px;
+    padding: 0;
+    background: var(--accent);
+    border: 0;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background-color 0.35s ease;
+}
+
+.switch:active {
+    background: #60a5fa;
+}
+
+.switch-knob {
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    width: 26px;
+    height: 26px;
+    background: #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+    transition: transform 0.35s ease;
+}
+
+body.toi .switch-knob {
+    transform: translateX(32px);
+}
