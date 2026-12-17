@@ -10,3 +10,16 @@ body {
     max-width: 1200px;
     margin: 0 auto;
 }
+
+.sand-dune {
+    float: left;
+    width: 300px;
+    margin: 0 42px 26px 0;
+}
+
+.sand-dune img {
+    display: block;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
