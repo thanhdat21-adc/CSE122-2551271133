@@ -39,3 +39,14 @@ body {
     border: 2px dashed #E07B00;
     border-radius: 16px;
 }
+
+.intro-card p {
+    margin: 0 0 22px;
+    font-size: 1.35rem;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+.intro-card p:last-child {
+    margin-bottom: 0;
+}
