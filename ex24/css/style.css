@@ -46,3 +46,19 @@ body {
     text-align: center;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
+
+.plan-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.14);
+}
+
+.plan-card.hot {
+    border: 2px solid #4f46e5;
+    box-shadow: 0 20px 44px rgba(79, 70, 229, 0.28);
+    transform: translateY(-18px);
+}
+
+.plan-card.hot:hover {
+    transform: translateY(-26px);
+    box-shadow: 0 26px 54px rgba(79, 70, 229, 0.34);
+}
