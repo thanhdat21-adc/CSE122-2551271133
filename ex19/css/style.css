@@ -23,3 +23,12 @@ body {
     border-radius: 10px;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
 }
+
+.page-title {
+    overflow: hidden;
+    margin: 0 0 26px;
+    color: #C9A227;
+    font-size: 2.7rem;
+    font-weight: 700;
+    text-shadow: 3px 3px 7px rgba(0, 0, 0, 0.35);
+}
