@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 46px 20px 60px;
+    background: #10161a;
+    color: #e6e6e6;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.filter-page {
+    max-width: 900px;
+    margin: 0 auto;
+}
