@@ -138,3 +138,40 @@ body {
 .plan-card.hot .plan-button:hover {
     background: #4338ca;
 }
+
+@media (max-width: 992px) {
+    .plan-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .plan-card.hot {
+        transform: none;
+    }
+
+    .plan-card.hot:hover {
+        transform: translateY(-8px);
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        padding: 28px 16px 44px;
+    }
+
+    .pricing-title {
+        font-size: 1.9rem;
+    }
+
+    .pricing-sub {
+        font-size: 1.05rem;
+    }
+
+    .plan-card {
+        padding: 26px 20px 30px;
+    }
+
+    .plan-amount {
+        font-size: 2.6rem;
+    }
+}
