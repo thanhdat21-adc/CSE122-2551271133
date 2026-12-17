@@ -1,0 +1,12 @@
+body {
+    margin: 0;
+    padding: 44px 22px 60px;
+    background: #f5f7fa;
+    color: #1e293b;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.gallery-page {
+    max-width: 1240px;
+    margin: 0 auto;
+}
