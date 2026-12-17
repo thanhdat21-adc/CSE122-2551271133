@@ -50,3 +50,8 @@ body {
 .intro-card p:last-child {
     margin-bottom: 0;
 }
+
+.keyword {
+    color: #C62828;
+    font-weight: 700;
+}
