@@ -112,3 +112,25 @@ code {
     font-size: 1.15rem;
     transition: color 0.45s ease;
 }
+
+@media (max-width: 768px) {
+    body {
+        padding: 24px 14px 40px;
+    }
+
+    .page-head {
+        margin-bottom: 24px;
+    }
+
+    .page-title {
+        font-size: 1.6rem;
+    }
+
+    .info-card {
+        padding: 20px 20px 24px;
+    }
+
+    .info-card p {
+        font-size: 1.05rem;
+    }
+}
