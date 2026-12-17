@@ -105,3 +105,10 @@ code {
     font-family: "Consolas", "Courier New", monospace;
     font-size: 1.05em;
 }
+
+.status-note {
+    margin: 34px 0 0;
+    color: var(--muted);
+    font-size: 1.15rem;
+    transition: color 0.45s ease;
+}
