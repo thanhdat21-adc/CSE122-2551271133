@@ -38,3 +38,12 @@ body {
     line-height: 1.75;
     text-align: justify;
 }
+
+.article-text p:first-of-type::first-letter {
+    float: left;
+    padding: 6px 14px 0 0;
+    color: #E65100;
+    font-size: 4.4rem;
+    font-weight: 700;
+    line-height: 0.8;
+}
