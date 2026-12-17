@@ -40,3 +40,23 @@ body {
     text-align: center;
     letter-spacing: 1px;
 }
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 36px;
+}
+
+.filter-btn {
+    padding: 10px 22px;
+    background: #232b30;
+    border: 1px solid #3a444a;
+    border-radius: 8px;
+    color: #e6e6e6;
+    font-family: inherit;
+    font-size: 1.15rem;
+    cursor: pointer;
+    transition: background 0.25s ease, color 0.25s ease, transform 0.15s ease;
+}
