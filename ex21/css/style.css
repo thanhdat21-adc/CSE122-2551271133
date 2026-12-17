@@ -15,3 +15,30 @@ body {
         "menu   main   ads";
     min-height: 100vh;
 }
+
+/* --- Vùng 1: banner --- */
+.site-banner {
+    grid-area: banner;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 12px 26px;
+    background:
+        linear-gradient(90deg, #C62828 0%, #C62828 45%, #A31414 100%),
+        url("../images/Nen_banner.jpg") center / cover no-repeat #C62828;
+    color: #ffffff;
+}
+
+.banner-logo {
+    width: 54px;
+    height: 54px;
+    object-fit: cover;
+    border-radius: 8px;
+    background: #ffffff;
+}
+
+.banner-title {
+    margin: 0;
+    font-size: 1.9rem;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.45);
+}
