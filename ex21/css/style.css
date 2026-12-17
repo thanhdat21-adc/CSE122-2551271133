@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #fdfdfb url("../images/Nen6.GIF") repeat;
+    color: #212121;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+.page-grid {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr) 160px;
+    grid-template-rows: auto minmax(0, 1fr);
+    grid-template-areas:
+        "banner banner banner"
+        "menu   main   ads";
+    min-height: 100vh;
+}
