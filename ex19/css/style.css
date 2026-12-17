@@ -55,3 +55,23 @@ body {
     color: #C62828;
     font-weight: 700;
 }
+
+@media (max-width: 768px) {
+    .sand-dune {
+        float: none;
+        width: 100%;
+        margin: 0 0 24px;
+    }
+
+    .page-title {
+        font-size: 1.9rem;
+    }
+
+    .intro-card {
+        padding: 20px 22px;
+    }
+
+    .intro-card p {
+        font-size: 1.1rem;
+    }
+}
