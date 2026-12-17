@@ -32,3 +32,10 @@ body {
     font-weight: 700;
     text-shadow: 3px 3px 7px rgba(0, 0, 0, 0.35);
 }
+
+.intro-card {
+    overflow: hidden;
+    padding: 28px 36px;
+    border: 2px dashed #E07B00;
+    border-radius: 16px;
+}
