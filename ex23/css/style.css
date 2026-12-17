@@ -27,3 +27,19 @@ body {
     color: #64748b;
     font-size: 1.15rem;
 }
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.photo-card {
+    position: relative;
+    height: 210px;
+    margin: 0;
+    background: #dde3ea;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+}
