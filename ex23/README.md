@@ -25,6 +25,16 @@ ex23/
 
 Mở `ex23/index.html` bằng trình duyệt, rê chuột qua từng ảnh. Không có JavaScript, không cần Internet.
 
+```bash
+# Cách 1: phục vụ tĩnh bằng Node
+git clone https://github.com/thanhdat21-adc/CSE122-2551271133.git
+cd CSE122-2551271133/ex23
+npx serve .
+
+# Cách 2: mở trực tiếp
+# Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
+```
+
 ## Kỹ thuật CSS đáng chú ý
 
 ```css
