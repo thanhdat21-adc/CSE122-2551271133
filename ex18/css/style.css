@@ -90,3 +90,22 @@ body {
     list-style-image: url("../images/icon_list_c.gif");
     break-inside: avoid;
 }
+
+@media (max-width: 768px) {
+    .article-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .article-figure {
+        width: 70%;
+        margin: 0 auto;
+    }
+
+    .flavor-list {
+        columns: 1;
+    }
+
+    .article-title {
+        font-size: 2.2rem;
+    }
+}
