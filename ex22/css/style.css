@@ -1,26 +1,26 @@
 :root {
-    --bg: #f1f5f9;
-    --text: #0f172a;
-    --card: #ffffff;
-    --border: #e2e8f0;
-    --muted: #64748b;
-    --accent: #2563eb;
+    --nen: #ffffff;
+    --chu: #0f172a;
+    --the: #f1f5f9;
+    --vien: #e2e8f0;
+    --nhan: #2563eb;
+    --phu: #64748b;
 }
 
 body.toi {
-    --bg: #0f172a;
-    --text: #e2e8f0;
-    --card: #1e293b;
-    --border: #334155;
-    --muted: #94a3b8;
-    --accent: #60a5fa;
+    --nen: #0f172a;
+    --chu: #e2e8f0;
+    --the: #1e293b;
+    --vien: #334155;
+    --nhan: #60a5fa;
+    --phu: #94a3b8;
 }
 
 body {
     margin: 0;
     padding: 40px 24px 56px;
-    background: var(--bg);
-    color: var(--text);
+    background-color: var(--nen);
+    color: var(--chu);
     font-family: "Segoe UI", Tahoma, sans-serif;
     transition: background-color 0.45s ease, color 0.45s ease;
 }
@@ -30,6 +30,7 @@ body {
     margin: 0 auto;
 }
 
+.thanh-dau,
 .page-head {
     display: flex;
     align-items: center;
@@ -40,18 +41,19 @@ body {
 
 .page-title {
     margin: 0;
-    color: var(--text);
+    color: var(--chu);
     font-size: 2.4rem;
     transition: color 0.45s ease;
 }
 
+.cong-gat,
 .switch {
     position: relative;
     flex: 0 0 auto;
-    width: 66px;
-    height: 34px;
+    width: 64px;
+    height: 32px;
     padding: 0;
-    background: var(--accent);
+    background: var(--nhan);
     border: 0;
     border-radius: 999px;
     cursor: pointer;
@@ -66,8 +68,8 @@ body {
     position: absolute;
     top: 4px;
     left: 4px;
-    width: 26px;
-    height: 26px;
+    width: 24px;
+    height: 24px;
     background: #ffffff;
     border-radius: 50%;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
@@ -81,22 +83,22 @@ body.toi .switch-knob {
 .info-card {
     margin-bottom: 26px;
     padding: 26px 32px 30px;
-    background: var(--card);
-    border: 1px solid var(--border);
+    background: var(--the);
+    border: 1px solid var(--vien);
     border-radius: 10px;
     transition: background-color 0.45s ease, border-color 0.45s ease;
 }
 
 .card-title {
     margin: 0 0 16px;
-    color: var(--accent);
+    color: var(--nhan);
     font-size: 1.5rem;
     transition: color 0.45s ease;
 }
 
 .info-card p {
     margin: 0;
-    color: var(--text);
+    color: var(--chu);
     font-size: 1.3rem;
     line-height: 1.6;
 }
@@ -108,7 +110,7 @@ code {
 
 .status-note {
     margin: 34px 0 0;
-    color: var(--muted);
+    color: var(--phu);
     font-size: 1.15rem;
     transition: color 0.45s ease;
 }
