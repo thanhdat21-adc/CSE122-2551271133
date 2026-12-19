@@ -1,9 +1,18 @@
+:root {
+    --bg: #1c2226;
+    --page-bg: #10161a;
+    --accent: #0d6efd;
+    --text: #e6e6e6;
+    --btn-bg: #232b30;
+    --btn-border: #3a444a;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
     padding: 46px 20px 60px;
-    background: #10161a;
-    color: #e6e6e6;
+    background: var(--page-bg);
+    color: var(--text);
     font-family: "Segoe UI", Arial, sans-serif;
 }
 
@@ -14,7 +23,7 @@ body {
 
 .photo-frame {
     padding: 28px 28px 32px;
-    background: #1c2226;
+    background: var(--bg);
     border-radius: 12px;
     box-shadow: 0 14px 34px rgba(0, 0, 0, 0.55);
 }
@@ -51,10 +60,10 @@ body {
 
 .filter-btn {
     padding: 10px 22px;
-    background: #232b30;
-    border: 1px solid #3a444a;
+    background: var(--btn-bg);
+    border: 1px solid var(--btn-border);
     border-radius: 8px;
-    color: #e6e6e6;
+    color: var(--text);
     font-family: inherit;
     font-size: 1.15rem;
     cursor: pointer;
@@ -63,12 +72,12 @@ body {
 
 .filter-btn:hover {
     transform: translateY(-2px);
-    border-color: #0d6efd;
+    border-color: var(--accent);
 }
 
 .filter-btn.is-active {
-    background: #0d6efd;
-    border-color: #0d6efd;
+    background: var(--accent);
+    border-color: var(--accent);
     color: #ffffff;
     font-weight: 600;
 }
@@ -156,5 +165,14 @@ body {
         flex: 1 1 44%;
         padding: 10px 8px;
         font-size: 1rem;
+    }
+}
+
+/* Giao diện tối: ghi đè biến, nền trang/khung quanh sâu hơn, giữ khung ảnh #1c2226 */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --page-bg: #0b1114;
+        --btn-bg: #1a2126;
+        --btn-border: #2f3a40;
     }
 }

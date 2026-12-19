@@ -33,14 +33,18 @@ npx serve .
 # Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
 ```
 
+## Kết quả
+
+![Bài 20 — CSS3 filters](../docs/screenshots/ex20-css3-filters.png)
+
 ## Các khối trên trang
 
 | Selector / id | Vai trò |
 | --- | --- |
-| `.photo-frame` | Khung nền `#10161a` chứa ảnh |
+| `.photo-frame` | Khung ảnh (`.khung-anh`) nền `#1c2226`, `border-radius: 12px` |
 | `#rose-photo` / `.photo` | Tấm ảnh nhận lớp `fx-*` |
 | `.frame-caption` | Chữ "Special For You" gradient vàng (`background-clip: text`) |
-| `#filter-bar` / `.filter-btn` | 13 nút; nút đang chọn có lớp `.is-active` |
+| `#filter-bar` / `.filter-btn` | 13 nút (`.thanh-nut`); nút đang chọn có lớp `.is-active`, nền xanh `#0d6efd` |
 | `#wave-filter` | `<filter>` SVG gồm `feTurbulence` + `feDisplacementMap` |
 
 ## Bảng hiệu ứng
@@ -69,3 +73,12 @@ npx serve .
 
 - Ảnh chưa có hiệu ứng nào cho tới khi `js/script.js` chạy (mặc định áp `gray`). Tắt JavaScript thì ảnh hiện nguyên bản.
 - `transition: filter 0.35s ease` làm các hiệu ứng chuyển mượt.
+- Màu chính khai báo một lần trong `:root` (`--bg`, `--accent`, ...); `@media (prefers-color-scheme: dark)` ghi đè biến cho nền trang.
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Lớp / Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, học kỳ I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex20/
