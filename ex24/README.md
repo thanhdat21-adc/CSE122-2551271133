@@ -31,12 +31,16 @@ npx serve .
 # Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
 ```
 
+## Kết quả
+
+![Bài 24 — Pricing](../docs/screenshots/ex24-pricing-cards.png)
+
 ## Ba gói
 
 | Gói | Nhãn | Giá | Điểm nổi bật |
 | --- | --- | --- | --- |
 | Starter | Cơ bản | `0đ` | 12 bài HTML/CSS, Video hướng dẫn, Hỗ trợ qua email |
-| Pro | Phổ biến nhất | `499k/tháng` | 30 bài HTML/CSS/JS, Bootstrap 5, Chấm bài + phản hồi, Hỗ trợ 1-1 |
+| Pro | Phổ biến nhất | `499k/tháng` | 30 bài HTML/CSS/JS, Bootstrap 6, Chấm bài + phản hồi, Hỗ trợ 1-1 |
 | Team | Nâng cao | `1.2tr/tháng` | Mọi quyền lợi gói Pro, Dự án nhóm, Mentor riêng |
 
 ## Kỹ thuật CSS đáng chú ý
@@ -46,11 +50,11 @@ npx serve .
 .plan-card { display: flex; flex-direction: column; }
 .plan-list { flex: 1 1 auto; }            /* đẩy nút xuống đáy */
 .plan-card:hover { transform: translateY(-8px); box-shadow: 0 14px 30px rgba(15,23,42,.14); }
-.plan-card.hot { border: 2px solid #4f46e5; transform: translateY(-18px); }
+.plan-card.hot { border: 2px solid #4f46e5; transform: translateY(-10px); }
 ```
 
 - Nhãn gói là pill `border-radius: 999px`, `text-transform: uppercase`.
-- `@media (max-width: 992px)`: một cột và bỏ `translateY(-18px)` của gói nổi bật.
+- `@media (max-width: 768px)`: một cột và bỏ `translateY(-10px)` của gói nổi bật.
 
 ## Đối chiếu yêu cầu đề bài
 
@@ -61,7 +65,7 @@ npx serve .
 
 ## JavaScript tương tác
 
-`js/script.js` chèn nút chuyển kỳ thanh toán vào `header.pricing-head` (inline style):
+`js/script.js` chèn nút chuyển kỳ thanh toán vào `header.pricing-head` (kiểu dáng đặt trong class `.billing-toggle` của CSS, ES6):
 
 - **"Tính theo năm (−2 tháng)"** — nhân giá `.plan-amount` ×10 và đổi đơn vị `.plan-unit` từ `/tháng` → `/năm`.
 - Bấm lại — khôi phục giá tháng ban đầu (JS lưu sẵn chuỗi gốc, nên không mất dữ liệu).
@@ -71,3 +75,11 @@ Lưới 3 cột, hover `translateY` và gói `hot` vẫn thuần CSS; JavaScript
 ## Ghi chú
 
 - Nút "Bắt đầu / Đăng ký ngay / Liên hệ" chỉ là điểm minh hoạ, chưa gắn xử lý — đề bài không yêu cầu.
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Lớp / Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, học kỳ I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex24/
