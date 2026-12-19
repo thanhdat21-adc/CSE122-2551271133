@@ -1,19 +1,50 @@
+:root {
+    --red: #C62828;
+    --red-dark: #8E0000;
+    --bg: #fdfdfb;
+    --ink: #212121;
+    --surface: #ffffff;
+    --line: #e0e0e0;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #17171c;
+        --ink: #eceaf0;
+        --surface: #1f1f27;
+        --line: #34343f;
+    }
+
+    body {
+        background-image: none;
+    }
+}
+
 body {
     margin: 0;
     padding: 0;
-    background: #fdfdfb url("../images/Nen6.GIF") repeat;
-    color: #212121;
+    background: var(--bg) url("../images/Nen6.GIF") repeat;
+    color: var(--ink);
     font-family: "Segoe UI", Tahoma, sans-serif;
 }
 
 .page-grid {
     display: grid;
-    grid-template-columns: 230px minmax(0, 1fr) 160px;
+    grid-template-columns: 200px minmax(0, 1fr) 160px;
     grid-template-rows: auto minmax(0, 1fr);
     grid-template-areas:
         "banner banner banner"
-        "menu   main   ads";
+        "menu   main   qc";
     min-height: 100vh;
+}
+
+/* Thu gọn menu bằng class (JS chỉ bật/tắt class, không inline style). */
+.page-grid.collapsed {
+    grid-template-columns: 0px minmax(0, 1fr) 160px;
+}
+
+.page-grid.collapsed .side-menu {
+    display: none;
 }
 
 /* --- Vùng 1: banner --- */
@@ -24,9 +55,20 @@ body {
     gap: 18px;
     padding: 12px 26px;
     background:
-        linear-gradient(90deg, #C62828 0%, #C62828 45%, #A31414 100%),
-        url("../images/Nen_banner.jpg") center / cover no-repeat #C62828;
+        linear-gradient(90deg, var(--red) 0%, var(--red) 45%, #A31414 100%),
+        url("../images/Nen_banner.jpg") center / cover no-repeat var(--red);
     color: #ffffff;
+}
+
+.menu-toggle {
+    margin-left: auto;
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
 }
 
 .banner-logo {
@@ -47,7 +89,7 @@ body {
 .side-menu {
     grid-area: menu;
     padding-top: 20px;
-    background: linear-gradient(180deg, #C62828 0%, #8E0000 100%);
+    background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%);
 }
 
 .menu-list {
@@ -78,12 +120,12 @@ body {
 .main-content {
     grid-area: main;
     padding: 28px 30px 46px;
-    background: #ffffff;
+    background: var(--surface);
 }
 
 .section-title {
     margin: 0 0 24px;
-    color: #C62828;
+    color: var(--red);
     font-size: 1.9rem;
 }
 
@@ -113,8 +155,8 @@ body {
 
 .content-card {
     padding: 28px 32px 34px;
-    background: #ffffff;
-    border: 1px solid #e0e0e0;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 10px;
 }
 
@@ -132,16 +174,16 @@ body {
 
 /* --- Vùng 4: cột quảng cáo --- */
 .ads-column {
-    grid-area: ads;
+    grid-area: qc;
     padding: 22px 12px;
-    background: #ffffff;
+    background: var(--surface);
 }
 
 .ad-item {
     margin: 0 0 18px;
     padding: 0;
-    background: #ffffff;
-    border: 1px solid #e0e0e0;
+    background: var(--surface);
+    border: 1px solid var(--line);
     border-radius: 8px;
     overflow: hidden;
 }
@@ -160,7 +202,11 @@ body {
             "banner"
             "menu"
             "main"
-            "ads";
+            "qc";
+    }
+
+    .page-grid.collapsed {
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .site-banner {

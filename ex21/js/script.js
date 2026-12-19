@@ -1,34 +1,24 @@
-// Bai 21 — Thu gọn / mở rộng menu dọc (CSS Grid demo).
-(function () {
-    "use strict";
-
-    var grid = document.querySelector(".page-grid");
-    var banner = document.querySelector(".site-banner");
-    var menu = document.querySelector(".side-menu");
-    if (!grid || !banner || !menu) {
+// Bai 21 — Thu gon / mo rong menu doc (CSS Grid demo, ES6).
+(() => {
+    const grid = document.querySelector(".page-grid");
+    const banner = document.querySelector(".site-banner");
+    if (!grid || !banner) {
         return;
     }
 
-    var FULL = "230px minmax(0, 1fr) 160px";
-    var collapsed = false;
+    let collapsed = false;
 
-    var btn = document.createElement("button");
+    const btn = document.createElement("button");
     btn.type = "button";
-    btn.textContent = "☰ Ẩn menu";
-    btn.style.cssText = "margin-left:auto;padding:8px 14px;border:0;border-radius:8px;" +
-        "background:rgba(255,255,255,.22);color:#fff;font-weight:700;cursor:pointer";
+    btn.className = "menu-toggle";
+    btn.textContent = "\u2630 \u1EA8n menu";
 
-    btn.addEventListener("click", function () {
+    btn.addEventListener("click", () => {
         collapsed = !collapsed;
-        if (collapsed) {
-            menu.style.display = "none";
-            grid.style.gridTemplateColumns = "0px minmax(0, 1fr) 160px";
-            btn.textContent = "☰ Hiện menu";
-        } else {
-            menu.style.display = "";
-            grid.style.gridTemplateColumns = FULL;
-            btn.textContent = "☰ Ẩn menu";
-        }
+        grid.classList.toggle("collapsed", collapsed);
+        btn.textContent = collapsed
+            ? "\u2630 Hi\u1EC7n menu"
+            : "\u2630 \u1EA8n menu";
     });
 
     banner.appendChild(btn);
