@@ -1,52 +1,43 @@
-// Bai 19 — Bật/tắt tô sáng từ khoá (float + BFC demo).
-(function () {
+// Bai 19 — Bat/tat to sang tu khoa (float + BFC demo).
+(() => {
     "use strict";
 
-    var page = document.querySelector(".intro-page");
-    var head = document.querySelector(".intro-page > *");
+    const page = document.querySelector(".intro-page");
     if (!page) {
         return;
     }
+    const head = document.querySelector(".intro-page > *");
 
-    var bar = document.createElement("div");
-    bar.style.cssText = "display:flex;gap:10px;align-items:center;margin:0 0 16px";
+    const bar = document.createElement("div");
+    bar.className = "kw-bar";
 
-    var toggle = document.createElement("button");
+    const toggle = document.createElement("button");
     toggle.type = "button";
+    toggle.className = "kw-toggle";
     toggle.textContent = "Tô sáng từ khoá";
-    toggle.style.cssText = "padding:8px 16px;border:2px dashed #C9A227;border-radius:8px;" +
-        "background:#fff;color:#8E6B00;font-weight:700;cursor:pointer";
 
-    var count = document.createElement("span");
-    count.style.cssText = "color:#64748b;font-size:.95rem";
+    const count = document.createElement("span");
+    count.className = "kw-count";
+    count.textContent = "Đang tắt";
 
-    var on = false;
+    const keywords = () => [...document.querySelectorAll(".keyword")];
+    let on = false;
 
-    function setHighlight(state) {
+    const setHighlight = (state) => {
         on = state;
-        Array.prototype.forEach.call(document.querySelectorAll(".keyword"), function (k) {
-            k.style.background = on ? "#FFF3C4" : "";
-            k.style.borderRadius = on ? "4px" : "";
-            k.style.padding = on ? "0 3px" : "";
-        });
+        keywords().forEach((k) => k.classList.toggle("on", on));
         toggle.textContent = on ? "Tắt tô sáng" : "Tô sáng từ khoá";
         count.textContent = on ? "Đang bật" : "Đang tắt";
-    }
+    };
 
-    toggle.addEventListener("click", function () {
-        setHighlight(!on);
-    });
+    toggle.addEventListener("click", () => setHighlight(!on));
 
-    // Bấm từng từ khoá để đảo trạng thái riêng lẻ.
-    page.addEventListener("click", function (e) {
-        var k = e.target.closest(".keyword");
-        if (!k) {
-            return;
+    // Bam tung tu khoa de dao trang thai rieng le.
+    page.addEventListener("click", (e) => {
+        const k = e.target.closest(".keyword");
+        if (k) {
+            k.classList.toggle("on");
         }
-        var lit = k.style.background !== "";
-        k.style.background = lit ? "" : "#FFF3C4";
-        k.style.borderRadius = lit ? "" : "4px";
-        k.style.padding = lit ? "" : "0 3px";
     });
 
     bar.appendChild(toggle);

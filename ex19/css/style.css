@@ -1,8 +1,20 @@
+:root {
+    --gold: #C9A227;
+    --orange: #E07B00;
+    --kw: #C62828;
+    --hl: #FFF3C4;
+    --bg: #ffffff;
+    --ink: #1f2937;
+    --muted: #64748b;
+    --btn-fg: #8E6B00;
+    --shadow: rgba(0, 0, 0, 0.35);
+}
+
 body {
     margin: 0;
     padding: 34px 26px;
-    background: #ffffff;
-    color: #1f1f1f;
+    background: var(--bg);
+    color: var(--ink);
     font-family: "Times New Roman", Georgia, serif;
 }
 
@@ -20,24 +32,24 @@ body {
 .sand-dune img {
     display: block;
     width: 100%;
-    border-radius: 10px;
-    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px var(--shadow);
 }
 
 .page-title {
     overflow: hidden;
     margin: 0 0 26px;
-    color: #C9A227;
-    font-size: 2.7rem;
+    color: var(--gold);
+    font-size: 28px;
     font-weight: 700;
-    text-shadow: 3px 3px 7px rgba(0, 0, 0, 0.35);
+    text-shadow: 3px 3px 7px var(--shadow);
 }
 
 .intro-card {
     overflow: hidden;
     padding: 28px 36px;
-    border: 2px dashed #E07B00;
-    border-radius: 16px;
+    border: 2px dashed var(--orange);
+    border-radius: 8px;
 }
 
 .intro-card p {
@@ -52,8 +64,48 @@ body {
 }
 
 .keyword {
-    color: #C62828;
+    color: var(--kw);
     font-weight: 700;
+}
+
+.keyword.on {
+    background: var(--hl);
+    border-radius: 4px;
+    padding: 0 3px;
+}
+
+.kw-bar {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin: 0 0 16px;
+}
+
+.kw-toggle {
+    padding: 8px 16px;
+    border: 2px dashed var(--gold);
+    border-radius: 8px;
+    background: var(--bg);
+    color: var(--btn-fg);
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.kw-count {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --bg: #0f172a;
+        --ink: #e5e7eb;
+        --kw: #ff8a80;
+        --hl: #3b3410;
+        --muted: #94a3b8;
+        --btn-fg: #e6c55a;
+        --shadow: rgba(0, 0, 0, 0.55);
+    }
 }
 
 @media (max-width: 768px) {
@@ -64,7 +116,7 @@ body {
     }
 
     .page-title {
-        font-size: 1.9rem;
+        font-size: 22px;
     }
 
     .intro-card {
