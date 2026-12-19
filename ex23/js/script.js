@@ -1,49 +1,44 @@
-// Bai 23 — Lightbox: bấm ảnh để phóng to fullscreen (CSS gallery demo).
-(function () {
-    "use strict";
-
-    var grid = document.querySelector(".photo-grid");
+// Bai 23 - Lightbox: bam anh de phong to fullscreen.
+// Dinh dang overlay nam trong css/style.css (.lightbox, .is-open);
+// JS chi tao phan tu, gan class va set src/alt (ES6, khong dung dinh dang inline).
+(() => {
+    const grid = document.querySelector(".photo-grid");
     if (!grid) {
         return;
     }
 
-    var overlay = document.createElement("div");
-    overlay.style.cssText = "position:fixed;inset:0;display:none;align-items:center;" +
-        "justify-content:center;flex-direction:column;gap:14px;background:rgba(15,23,42,.86);" +
-        "z-index:999;cursor:zoom-out;padding:24px";
+    const overlay = document.createElement("div");
+    overlay.className = "lightbox";
 
-    var big = document.createElement("img");
-    big.style.cssText = "max-width:90vw;max-height:80vh;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,.5)";
+    const big = document.createElement("img");
+    const cap = document.createElement("p");
 
-    var cap = document.createElement("p");
-    cap.style.cssText = "margin:0;color:#fff;font-size:1.3rem;font-family:'Segoe UI',sans-serif";
-
-    overlay.appendChild(big);
-    overlay.appendChild(cap);
+    [big, cap].forEach((el) => overlay.appendChild(el));
     document.body.appendChild(overlay);
 
-    function open(src, label) {
+    const open = (src, label) => {
         big.src = src;
         big.alt = label;
         cap.textContent = label;
-        overlay.style.display = "flex";
-    }
+        overlay.classList.add("is-open");
+    };
 
-    function close() {
-        overlay.style.display = "none";
-    }
+    const close = () => {
+        overlay.classList.remove("is-open");
+    };
 
-    grid.addEventListener("click", function (e) {
-        var img = e.target.closest(".photo-card img");
+    grid.addEventListener("click", (e) => {
+        const img = e.target.closest(".photo-card img");
         if (!img) {
             return;
         }
-        var label = img.getAttribute("alt") || "";
+        const label = img.alt || "";
         open(img.currentSrc || img.src, label);
     });
 
     overlay.addEventListener("click", close);
-    document.addEventListener("keydown", function (e) {
+
+    document.addEventListener("keydown", (e) => {
         if (e.key === "Escape") {
             close();
         }

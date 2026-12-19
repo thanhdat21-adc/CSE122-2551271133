@@ -4,7 +4,7 @@ Chương 3 — CSS3 nâng cao. Lưới 6 ảnh thắng cảnh Việt Nam; rê ch
 
 ## Mục tiêu
 
-- Lưới `repeat(3, 1fr)` tự co về 2 cột rồi 1 cột.
+- Lưới `repeat(3, 1fr)` tự co về 2 cột rồi 1 cột; ảnh `height: 180px`, `object-fit: cover`, thẻ bo góc `12px`.
 - `figure` là `position: relative`, `figcaption` áp dụng `position: absolute` đè lên ảnh.
 - `overflow: hidden` để ảnh phóng to không tràn ra ngoài thẻ.
 - Hiệu ứng `:hover` bằng `transform` và `opacity`.
@@ -36,11 +36,16 @@ npx serve .
 # Nháy đúp index.html, hoặc chuột phải → Open with Live Server (VS Code)
 ```
 
+## Kết quả
+
+![Bài 23 — Hover gallery](../docs/screenshots/ex23-hover-gallery.png)
+
 ## Kỹ thuật CSS đáng chú ý
 
 ```css
-.photo-card { position: relative; height: 210px; overflow: hidden; }
-.photo-card img { object-fit: cover; transition: transform 0.4s ease; }
+:root { --bg: #f5f7fa; --ink: #1e293b; --accent: #64748b; }
+.photo-card { position: relative; border-radius: 12px; overflow: hidden; }
+.photo-card img { height: 180px; object-fit: cover; transition: transform 0.4s ease; }
 .photo-label { position: absolute; inset-inline: 0; bottom: 0;
                background: linear-gradient(to top, #000 0%, rgba(0,0,0,0) 100%); }
 .photo-card:hover img { transform: scale(1.12); }
@@ -49,6 +54,7 @@ npx serve .
 
 - `@media (max-width: 992px)`: lưới còn 2 cột.
 - `@media (max-width: 768px)`: 1 cột và **tắt** `transform` phóng to (xem ghi chú).
+- `@media (prefers-color-scheme: dark)`: ghi đè biến `--bg`, `--ink`, `--accent`.
 
 ## Sáu ảnh
 
@@ -65,7 +71,7 @@ Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằn
 
 `js/script.js` thêm **lightbox** (không đụng tới hiệu ứng hover CSS):
 
-- Bấm vào ảnh — JS tạo overlay `position: fixed` phủ nền tối, phóng to ảnh và hiện `alt` làm chú thích.
+- Bấm vào ảnh — JS tạo overlay (class `.lightbox` trong CSS, không inline style) phủ nền tối, phóng to ảnh và hiện `alt` làm chú thích.
 - Đóng bằng cách **bấm ra ngoài** ảnh hoặc nhấn **Esc**.
 
 Toàn bộ hover zoom + caption vẫn là CSS thuần; JavaScript chỉ bổ sung chế độ xem ảnh fullscreen.
@@ -74,3 +80,11 @@ Toàn bộ hover zoom + caption vẫn là CSS thuần; JavaScript chỉ bổ sun
 
 - Trên thiết bị cảm ứng không có `:hover`, nên caption luôn hiển thị ở mức `opacity: 0.92` — thông tin không bị mất.
 - Quy tắc `transform: none` ở màn hẹp tránh ảnh bị cắt khi phóng to trong ô hẹp.
+
+## Tác giả & Liên hệ
+
+- **Họ và tên:** Vũ Thành Đạt — **Mã sinh viên:** `2551271133`
+- **Lớp / Môn:** CSE122 — Phát triển ứng dụng Web cơ bản, Đại học Thủy lợi, học kỳ I 2025–2026
+- **Email:** [axyz25242@gmail.com](mailto:axyz25242@gmail.com)
+- **GitHub:** https://github.com/thanhdat21-adc/CSE122-2551271133
+- **Demo:** https://thanhdat21-adc.github.io/CSE122-2551271133/ex23/
