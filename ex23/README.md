@@ -15,6 +15,7 @@ Chương 3 — CSS3 nâng cao. Lưới 6 ảnh thắng cảnh Việt Nam; rê ch
 ex23/
 ├── index.html      # header + section.photo-grid với 6 figure
 ├── css/style.css   # lưới, caption gradient, hover
+├── js/script.js    # lightbox: bấm ảnh để phóng fullscreen
 └── images/
     ├── 1-vinh-ha-long.jpg   ├── 4-fansipan.jpg
     ├── 2-son-doong.jpg      ├── 5-mekong.jpg
@@ -23,7 +24,7 @@ ex23/
 
 ## Cách chạy
 
-Mở `ex23/index.html` bằng trình duyệt, rê chuột qua từng ảnh. Không có JavaScript, không cần Internet.
+Mở `ex23/index.html` bằng trình duyệt, rê chuột qua từng ảnh, bấm ảnh để mở lightbox. Có JavaScript (không tải thêm thư viện), không cần Internet.
 
 ```bash
 # Cách 1: phục vụ tĩnh bằng Node
@@ -58,7 +59,16 @@ Vịnh Hạ Long, Hang Sơn Đoòng, Thác Bản Giốc, Fansipan, Đồng bằn
 - [x] Thư viện ảnh dạng lưới nhiều cột.
 - [x] Hiệu ứng khi rê chuột (zoom + caption).
 - [x] Caption đè lên ảnh bằng gradient tối dần.
-- [x] Không dùng JavaScript cho hiệu ứng.
+- [x] Hiệu ứng zoom + caption khi rê chuột làm hoàn toàn bằng CSS (`:hover`), không phụ thuộc JavaScript.
+
+## JavaScript tương tác
+
+`js/script.js` thêm **lightbox** (không đụng tới hiệu ứng hover CSS):
+
+- Bấm vào ảnh — JS tạo overlay `position: fixed` phủ nền tối, phóng to ảnh và hiện `alt` làm chú thích.
+- Đóng bằng cách **bấm ra ngoài** ảnh hoặc nhấn **Esc**.
+
+Toàn bộ hover zoom + caption vẫn là CSS thuần; JavaScript chỉ bổ sung chế độ xem ảnh fullscreen.
 
 ## Ghi chú
 

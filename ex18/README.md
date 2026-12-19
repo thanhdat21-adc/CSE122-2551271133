@@ -1,6 +1,6 @@
 # Bài 18 — Drop cap và danh sách nhiều cột
 
-Chương 3 — CSS3 nâng cao. Bài tập thuần CSS: chữ cái đầu khổ lớn kiểu báo chí, danh sách món ăn xếp 2 cột và ảnh minh hoạ bo góc.
+Chương 3 — CSS3 nâng cao. Bài tập CSS3 (kèm JavaScript): chữ cái đầu khổ lớn kiểu báo chí, danh sách món ăn xếp 2 cột, ảnh minh hoạ bo góc, và nút đổi cỡ chữ bài đọc.
 
 ## Mục tiêu
 
@@ -14,6 +14,7 @@ Chương 3 — CSS3 nâng cao. Bài tập thuần CSS: chữ cái đầu khổ l
 ex18/
 ├── index.html          # bài viết + hộp "Hương vị miền Nam"
 ├── css/style.css       # drop cap, multi-column, lưới 2 vùng
+├── js/script.js        # nút tăng/giảm cỡ chữ bài đọc
 └── images/
     ├── Diendien.jpg        # ảnh bông điên điển
     └── icon_list_c.gif     # bullet xanh dùng cho danh sách
@@ -21,7 +22,7 @@ ex18/
 
 ## Cách chạy
 
-Mở `ex18/index.html` bằng trình duyệt. Không có JavaScript, không cần Internet.
+Mở `ex18/index.html` bằng trình duyệt. Có JavaScript (không tải thêm thư viện), không cần Internet.
 
 ```bash
 # Cách 1: phục vụ tĩnh bằng Node
@@ -56,6 +57,15 @@ npx serve .
 ## Bảy món trong danh sách
 
 Bánh tráng Mỹ Lồng – bánh phồng Sơn Đốc, Dồi lươn rim nước cốt dừa, Bún mắm, Bún nước lèo Sóc Trăng, Nem lai Vung, Cốm dẹp, Bưởi Tân Triều.
+
+## JavaScript tương tác
+
+`js/script.js` chèn một thanh công cụ vào đầu `.article-page` với ba nút tự dựng (inline style, không cần thêm CSS):
+
+- **A− / A+** — giảm/tăng cỡ chữ `.article-text` qua mảng mức `[0.9, 1.0, 1.15, 1.3]` rem.
+- **Mặc định** — trả về mức 1.0 rem.
+
+Drop cap (`::first-letter`) và danh sách nhiều cột (`columns`) vẫn thuần CSS; JavaScript chỉ đổi `font-size` để minh hoạ DOM API.
 
 ## Đối chiếu yêu cầu đề bài
 

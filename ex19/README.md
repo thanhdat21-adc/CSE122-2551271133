@@ -14,12 +14,13 @@ Chương 3 — CSS3 nâng cao. Trang giới thiệu Mũi Né: ảnh cát trôi s
 ex19/
 ├── index.html      # figure ảnh + tiêu đề + thẻ giới thiệu
 ├── css/style.css   # float, viền nét đứt, bóng chữ
+├── js/script.js    # nút tô sáng từ khoá + bật/tắt từng từ
 └── images/muine.jpg
 ```
 
 ## Cách chạy
 
-Mở `ex19/index.html` bằng trình duyệt. Không có JavaScript, không cần Internet.
+Mở `ex19/index.html` bằng trình duyệt. Có JavaScript (không tải thêm thư viện), không cần Internet.
 
 ```bash
 # Cách 1: phục vụ tĩnh bằng Node
@@ -46,6 +47,15 @@ npx serve .
 - `overflow: hidden` trên `.page-title` và `.intro-card` tạo BFC, khiến khối **không bị ảnh trôi đè lên** — đây là điểm chính của bài.
 - `text-shadow: 3px 3px 7px rgba(0,0,0,.35)` cho tiêu đề.
 - `@media (max-width: 768px)`: `float: none; width: 100%` để ảnh chiếm toàn bề rộng trên màn hẹp.
+
+## JavaScript tương tác
+
+`js/script.js` chèn nút **"Tô sáng từ khoá"** (inline style) vào đầu trang và dùng event delegation:
+
+- Bấm nút — bật/tắt nền vàng `#FFF3C4` cho **mọi** `.keyword` cùng lúc.
+- Bấm **từng** từ khoá — đảo trạng thái tô sáng riêng lẻ (không cần reload).
+
+Float, BFC và `text-shadow` vẫn thuần CSS; JavaScript chỉ thêm/tắt lớp tô sáng.
 
 ## Đối chiếu yêu cầu đề bài
 

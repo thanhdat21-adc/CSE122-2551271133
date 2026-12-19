@@ -13,12 +13,13 @@ Chương 3 — CSS3 nâng cao. Ba thẻ gói học dựng bằng Flexbox trong l
 ```
 ex24/
 ├── index.html      # header + section.plan-grid với 3 article.plan-card
-└── css/style.css   # lưới, hover, gói nổi bật
+├── css/style.css   # lưới, hover, gói nổi bật
+└── js/script.js    # nút chuyển kỳ thanh toán Tháng / Năm
 ```
 
 ## Cách chạy
 
-Mở `ex24/index.html` bằng trình duyệt. Không có JavaScript, không cần Internet, không dùng ảnh.
+Mở `ex24/index.html` bằng trình duyệt. Có JavaScript (không tải thêm thư viện), không cần Internet, không dùng ảnh.
 
 ```bash
 # Cách 1: phục vụ tĩnh bằng Node
@@ -57,6 +58,15 @@ npx serve .
 - [x] Hiệu ứng chuyển động khi rê chuột.
 - [x] Bố cục Flexbox + Grid, không dùng bảng.
 - [x] Responsive về một cột trên màn hẹp.
+
+## JavaScript tương tác
+
+`js/script.js` chèn nút chuyển kỳ thanh toán vào `header.pricing-head` (inline style):
+
+- **"Tính theo năm (−2 tháng)"** — nhân giá `.plan-amount` ×10 và đổi đơn vị `.plan-unit` từ `/tháng` → `/năm`.
+- Bấm lại — khôi phục giá tháng ban đầu (JS lưu sẵn chuỗi gốc, nên không mất dữ liệu).
+
+Lưới 3 cột, hover `translateY` và gói `hot` vẫn thuần CSS; JavaScript chỉ đổi nội dung giá.
 
 ## Ghi chú
 

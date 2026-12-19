@@ -14,6 +14,7 @@ Chương 3 — CSS3 nâng cao. Trang "Hệ thống bài tập Lập trình Web" 
 ex21/
 ├── index.html          # header / nav / main / aside
 ├── css/style.css       # lưới 4 vùng + responsive
+├── js/script.js        # nút thu gọn / mở rộng menu dọc
 └── images/
     ├── LogoTT.gif          # logo trung tâm
     ├── Nen6.GIF            # nền lặp toàn trang
@@ -23,7 +24,7 @@ ex21/
 
 ## Cách chạy
 
-Mở `ex21/index.html` bằng trình duyệt. Không có JavaScript, không cần Internet.
+Mở `ex21/index.html` bằng trình duyệt. Có JavaScript (không tải thêm thư viện), không cần Internet.
 
 ```bash
 # Cách 1: phục vụ tĩnh bằng Node
@@ -57,6 +58,15 @@ grid-template-areas:
 - Menu: Ngôn ngữ HTML, Ngôn ngữ JavaScript, Các đối tượng trong JavaScript, CSS và bố cục hiện đại.
 - Hộp menu con: Đảo chuỗi, Phân tích chuỗi, Tìm và thay thế (bullet vẽ bằng `::before { content: "\2022" }`).
 - Thẻ nội dung: "Bài tập HTML cơ bản" — "Chào mừng các bạn đến với ngôn ngữ HTML".
+
+## JavaScript tương tác
+
+`js/script.js` chèn nút **"☰ Ẩn menu"** vào `header.site-banner` (inline style):
+
+- Bấm một lần — `nav.side-menu` ẩn (`display: none`) và cột menu trong lưới co về `0px`, phần nội dung mở rộng.
+- Bấm lần nữa — khôi phục lưới `230px minmax(0, 1fr) 160px`.
+
+Bố cục 4 vùng vẫn do `grid-template-areas` (CSS) quyết định; JavaScript chỉ đổi `grid-template-columns` inline để minh hoạ thao tác DOM trên Grid.
 
 ## Đối chiếu yêu cầu đề bài
 
