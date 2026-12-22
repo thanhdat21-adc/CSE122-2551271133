@@ -1,0 +1,23 @@
+body {
+  background-color: #f1f3f5;
+}
+
+.club-card {
+  max-width: 720px;
+}
+
+.form-label {
+  margin-bottom: 0.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field:has(.radio),
+.form-field:has(.check) {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+}
