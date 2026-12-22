@@ -1,0 +1,13 @@
+.container {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+.table-responsive table {
+  --bs-table-striped-bg: var(--bs-bg-2);
+  --bs-table-hover-bg: var(--bs-bg-3);
+}
+
+.table thead th {
+  white-space: nowrap;
+}
