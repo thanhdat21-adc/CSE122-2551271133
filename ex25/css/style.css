@@ -1,0 +1,12 @@
+/* ex25 — Bootstrap 6: các quy tắc Bootstrap chưa có sẵn */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Cho phép nút "Xem thêm" dùng align-self-start trong card-body */
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+}
